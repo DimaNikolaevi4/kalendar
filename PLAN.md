@@ -1,17 +1,17 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **30.11.2026 13:13 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **30.11.2026 15:10 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **301**
 
-Открытых задач: 162 · просрочено: **0** · сделано: 139
+Открытых задач: 161 · просрочено: **0** · сделано: 140
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
 | [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 29.11 12:48 | 1 | 0 | 0 |
 | [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 29.11 12:48 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 30.11 13:13 | 18 | 0 | 11 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 30.11 15:10 | 18 | 0 | 12 |
 | [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 30.11 13:13 | 255 | 0 | 121 |
 | [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 29.11 12:47 | 4 | 0 | 1 |
 | [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 29.11 12:48 | 1 | 0 | 0 |
@@ -31,7 +31,6 @@
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
-| 30.11.2026 | Konkurs | Подтвердить тему/студента/направление для АЧИИ «День энергетика»: «Охладительная установка на элементе Пельтье», Морозов Д. С. | в работе | 22.11 тема закреплена за этой конференцией: «Охладительная установка на элементе Пельтье» (готовый диплом Самойленко/Алисова в E:\конкурсы\Диплом охладительная установка…), студент Морозов Данил Сергеевич, 3 курс КИП-31, направление № 4 «Электроэнергетика, электротехника и возобновляемая энергетика». В Минск тему не подаём, чтобы не дублировать её в двух сборниках. К 25.11 подтвердить окончательно; вариант «расчёт ЗИП» отклонён владельцем (несерьёзная тема) 29.11.2026 — срок перенесён владельцем на 30.11.2026; проверка подтверждения темы/студента/направления раз в 3 дня до получения результата. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/plan-raboty.md) |
 | 30.11.2026 | MAX | [Коты, кошки и котята] Власти США выделят 1,5 млн долларов на оценку популяции бездомных кошек в Вашинг | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-11-30-011-vlasti-ssha-vydelyat-15-milliona-dollarov-dlya-p-p1.md) |
 | 30.11.2026 | MAX | [AI] ИИ-агрегаторы: один кошелёк вместо десятка подписок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-30-ii-agregatory-odin-koshelek-vmesto-podpisok.md) |
 | 30.11.2026 | MAX | [Забавное] Мама с медвежатами на рыбалке | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-30-random-AZ_aYrh4HL0.md) |
@@ -41,7 +40,7 @@
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
 | 01.12.2026 | Konkurs | Проверить список допущенных на guo-mpk.by (раз в 3 дня: 01.12, 04.12) | сделать | заявки отправлены 23.11.2026, первая проверка 28.11 — актуально. 30.11 решение владельца: проверять раз в 3 дня — 01.12, 04.12; после публикации итогов конференции 03–04.12 задачу снять с контроля. Ссылка: https://guo-mpk.by/ | — |
-| 01.12.2026 | Konkurs | Заявка АЧИИ «День энергетика» на energy_nauka@mail.ru (заочная форма) | сделать | дедлайн 01.12 | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
+| 01.12.2026 | Konkurs | Заявка АЧИИ «День энергетика» на energy_nauka@mail.ru (заочная форма) | сделать | дедлайн 01.12. Тема «Охладительная установка на элементе Пельтье», студент Корнев Евгений Владимирович (М-21), направление № 4, форма заочная. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 01.12.2026 | MAX | [Коты, кошки и котята] На фото — герои завтрашнего выпуска | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-01-012-vozniknovenie-porody-sibirskih-koshek-img1.md) |
 | 01.12.2026 | MAX | [AI] Что не сработало: ИИ-редактор в браузере | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-01-chto-ne-srabotalo-ii-redaktor-v-brauzere.md) |
 | 01.12.2026 | MAX | [Забавное] Маленький аллигатор | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-01-random-AaDpA01fcXY.md) |
@@ -51,7 +50,7 @@
 | 02.12.2026 | MAX | [Забавное] Подари перо | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-02-random-AaEawDEQOxo.md) |
 | 03.12.2026 | Konkurs | Выступление Минск (Google Meet, до 5 минут, с презентацией) | сделать | заседание секции № 2 («Гидропоника»); докладчик — Паталахин Павел Владимирович (2 курс, М-21); КИП-31 на практике 23.11–19.12, онлайн-эфир 03–04.12 ведёт студент М-21 | — |
 | 03.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-03-010-vash-kotenok-p1.md) |
-| 05.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | дедлайн 05.12 включительно | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
+| 05.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | дедлайн 05.12 включительно. Статья по теме «Охладительная установка на элементе Пельтье», студент Корнев Евгений Владимирович (М-21), направление № 4. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 05.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок: продолжение | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-05-010-vash-kotenok-p2.md) |
 | 07.12.2026 | MAX | [Коты, кошки и котята] Все о персидских кошках! | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-07-013-vse-o-persidskih-koshkah-p1.md) |
 
