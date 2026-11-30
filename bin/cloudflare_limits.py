@@ -40,6 +40,7 @@ SOURCES = {
     "pricing": BASE + "/pricing.mdx",
     "limits": BASE + "/limits.mdx",
     "docs_index": "https://developers.cloudflare.com/workers-ai/llms.txt",
+    "m2m100": "https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md",
 }
 
 SECTION_RU = {
@@ -184,6 +185,26 @@ def parse_index(text: str) -> dict:
     return {"pages": urls, "count": len(urls)}
 
 
+def parse_model_page(text: str) -> dict:
+    """Страница m2m100-1.2b: поддержка Batch и параметры — отдельный триггер из consumers.md."""
+    batch = re.search(r"\|\s*Batch\s*\|\s*(Yes|No)\s*\|", text)
+    zero = re.search(r"\|\s*Zero data retention\s*\|\s*(Yes|No)\s*\|", text)
+    unit = re.search(r"\|\s*Unit Pricing\s*\|\s*([^|]+?)\s*\|", text)
+    parameters: dict[str, str] = {}
+    for match in re.finditer(r"(?m)^([A-Za-z_\\\[\]]+)\s*\n\s*<code>(.+?)</code>([^\n<]*)", text):
+        name = match.group(1).replace("\\_", "_").replace("\\[", "[").replace("\\]", "]")
+        description = re.sub(r"\s+", " ", (match.group(2) + " " + match.group(3))).strip()
+        parameters[name] = description[:180]
+    return {
+        "batch": batch.group(1) if batch else None,
+        "batch_schema": "BatchInput [Open]" in text,
+        "zero_data_retention": zero.group(1) if zero else None,
+        "unit_pricing": re.sub(r"\s+", " ", unit.group(1)).strip() if unit else None,
+        "parameters": parameters,
+        "url": SOURCES["m2m100"],
+    }
+
+
 def estimate(costs: dict[str, float], free_neurons: int | None, tin: int, tout: int) -> int | None:
     if not free_neurons:
         return None
@@ -197,7 +218,8 @@ def estimate(costs: dict[str, float], free_neurons: int | None, tin: int, tout: 
     return int(free_neurons // per_request)
 
 
-def build_snapshot(pricing_text: str, limits_text: str, index_text: str, hashes: dict) -> dict:
+def build_snapshot(pricing_text: str, limits_text: str, index_text: str,
+                   m2m_text: str, hashes: dict) -> dict:
     pricing = parse_pricing(pricing_text)
     limits = parse_limits(limits_text)
     index = parse_index(index_text)
@@ -210,6 +232,7 @@ def build_snapshot(pricing_text: str, limits_text: str, index_text: str, hashes:
         "models": pricing["models"],
         "rate_limits": limits,
         "docs_index": index,
+        "m2m100": parse_model_page(m2m_text),
         "sources": {k: {"url": SOURCES[k], "sha256": v} for k, v in hashes.items()},
     }
 
@@ -262,6 +285,27 @@ def diff_snapshots(prev: dict, cur: dict) -> list[dict]:
         if prev["sources"].get(key, {}).get("sha256") != cur["sources"][key]["sha256"]:
             changes.append({"type": "source_changed", "source": key})
 
+    old_m2m, new_m2m = prev.get("m2m100"), cur["m2m100"]
+    if old_m2m:
+        if old_m2m.get("batch") != new_m2m.get("batch"):
+            changes.append({"type": "m2m100_batch_changed", "was": old_m2m.get("batch"),
+                            "now": new_m2m.get("batch")})
+        if old_m2m.get("batch_schema") != new_m2m.get("batch_schema"):
+            changes.append({"type": "m2m100_batch_schema_changed",
+                            "was": old_m2m.get("batch_schema"), "now": new_m2m.get("batch_schema")})
+        if old_m2m.get("unit_pricing") != new_m2m.get("unit_pricing"):
+            changes.append({"type": "m2m100_pricing_changed", "was": old_m2m.get("unit_pricing"),
+                            "now": new_m2m.get("unit_pricing")})
+        old_params, new_params = old_m2m.get("parameters", {}), new_m2m.get("parameters", {})
+        if old_params != new_params:
+            changes.append({
+                "type": "m2m100_parameters_changed",
+                "added": sorted(set(new_params) - set(old_params)),
+                "removed": sorted(set(old_params) - set(new_params)),
+                "changed": sorted(k for k in set(old_params) & set(new_params)
+                                  if old_params[k] != new_params[k]),
+            })
+
     old_pages, new_pages = set(prev["docs_index"].get("pages", [])), set(cur["docs_index"].get("pages", []))
     if old_pages != new_pages:
         changes.append({"type": "docs_pages_changed",
@@ -293,6 +337,14 @@ def describe(change: dict) -> str:
         return f"акции: {change['was']} → {change['now']}"
     if t == "source_changed":
         return f"изменён исходник документации: {change['source']}"
+    if t == "m2m100_batch_changed":
+        return f"m2m100 Batch API: {change['was']} → {change['now']}"
+    if t == "m2m100_batch_schema_changed":
+        return f"m2m100 схема BatchInput: {change['was']} → {change['now']}"
+    if t == "m2m100_pricing_changed":
+        return f"m2m100 цена: {change['was']} → {change['now']}"
+    if t == "m2m100_parameters_changed":
+        return (f"m2m100 параметры: +{change['added']} / -{change['removed']} / изменены {change['changed']}")
     if t == "docs_pages_changed":
         added, removed = change["added"], change["removed"]
         return (f"страницы docs: +{len(added)} / -{len(removed)}" +
@@ -400,7 +452,23 @@ def render_report(snap: dict) -> str:
             f"{fmt(est) if est is None else format(est, ',')} | {available} |")
 
     add("")
-    add("## 6. Акции и источники")
+    m2m = snap.get("m2m100", {})
+    add("## 6. m2m100 — переводчик из MAX")
+    add("")
+    add("| Параметр | Значение |")
+    add("| :--- | :--- |")
+    add(f"| Batch API | {fmt(m2m.get('batch'))} |")
+    add(f"| Схема BatchInput | {'есть' if m2m.get('batch_schema') else 'нет'} |")
+    add(f"| Zero data retention | {fmt(m2m.get('zero_data_retention'))} |")
+    add(f"| Unit Pricing | {fmt(m2m.get('unit_pricing'))} |")
+    add("")
+    params = m2m.get("parameters", {})
+    if params:
+        add("Параметры: " + ", ".join(f"`{name}`" for name in params) + ".")
+    else:
+        add("Параметры не разобраны — проверить страницу вручную.")
+    add("")
+    add("## 7. Акции и источники")
     add("")
     for promo in snap["promos"]:
         add(f"- {promo}")
@@ -497,7 +565,8 @@ def main() -> int:
                 out(f"ОШИБКА: не удалось получить {key}: {exc}")
                 return 2
 
-    snap = build_snapshot(texts["pricing"], texts["limits"], texts["docs_index"], hashes)
+    snap = build_snapshot(texts["pricing"], texts["limits"], texts["docs_index"],
+                          texts["m2m100"], hashes)
     prev_path = latest_snapshot()
     prev = load_json(prev_path) if prev_path else None
     changes = diff_snapshots(prev, snap) if prev else [{"type": "initial_snapshot", "date": snap["date"]}]

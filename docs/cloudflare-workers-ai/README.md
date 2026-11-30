@@ -13,6 +13,7 @@
 | `pricing` | `raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx` | дневная квота нейронов, цена, список моделей с ценой в нейронах, список моделей, требующих Paid, акции |
 | `limits` | `.../workers-ai/platform/limits.mdx` | rate limits по типам задач, исключения для отдельных моделей, rpm для платных моделей |
 | `docs_index` | `developers.cloudflare.com/workers-ai/llms.txt` | индекс страниц Workers AI — помогает заметить новые/удалённые страницы и модели |
+| `m2m100` | `developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md` | страница переводчика из `MAX`: поддержка Batch API, схема `BatchInput`, параметры, unit pricing |
 
 Страницы для человека:
 - <https://developers.cloudflare.com/workers-ai/platform/pricing/>
@@ -33,7 +34,9 @@
 4. **Список моделей, требующих Workers Paid или предоплаченных AI Gateway кредитов.**
 5. **Rate limits** по типам задач и исключения для отдельных моделей.
 6. **Акции** с датами окончания (например, скидка на Clairic до 01.12.2026).
-7. **Хэши исходников** — чтобы видеть правку документации даже без изменения разобранных полей.
+7. **Страницу m2m100** — поддержку Batch API, наличие схемы `BatchInput`, параметры и unit pricing
+   (отдельный триггер для `MAX`, см. `consumers.md`).
+8. **Хэши исходников** — чтобы видеть правку документации даже без изменения разобранных полей.
 
 ### Как правильно читать «бесплатные модели»
 
@@ -68,13 +71,16 @@ py bin\cloudflare_limits.py --apply --token-check
 1. Прочитать `/docs/cloudflare-workers-ai/README.md` (этот файл).
 2. Запустить скрипт **без** `--apply` и посмотреть список изменений.
 3. Запустить с `--apply`. Скрипт сам:
-   - пишет полный снимок в `history/YYYY-MM-DD.json` (только если есть изменения или снимков ещё нет);
+   - пишет полный еженедельный снимок в `history/YYYY-MM-DD.json`;
    - перегенерирует `limits.md` — актуальную таблицу;
    - дописывает события в `changes.jsonl`;
    - дописывает строку проверки в `checks.jsonl` (все проверки, даже без изменений).
 4. Сверить `limits.md` и `changes.jsonl` со списком потребителей в `consumers.md`.
-   Если изменились цены/лимиты или задеты модели из этого списка — **дописать сигнал
-   в `alerts.md`** по формату файла и доложить владельцу в финальной строке отчёта.
+   Сигнал в `alerts.md` пишется, если модель из списка ушла в Paid или исчезла из прайса,
+   изменились дневная квота, цена за 1 000 нейронов, rate limit Text Generation/Translation,
+   либо у m2m100 изменились параметры или пропала поддержка Batch API.
+   Формат записи — строго как в шапке `alerts.md`; статус «ожидает решения владельца».
+   Правки в `MAX` и на хостинге делает только владелец.
    Проект `MAX` использует `@cf/openai/gpt-oss-120b`, `@cf/meta/m2m100-1.2b`,
    `@cf/meta/llama-3.1-8b-instruct-fast` и `@cf/meta/llama-3.3-70b-instruct-fp8-fast`.
 5. Закоммитить и запушить поимённо, соблюдая правила `AGENTS.md`:

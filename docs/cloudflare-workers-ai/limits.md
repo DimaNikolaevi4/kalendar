@@ -1,6 +1,6 @@
 # Cloudflare Workers AI — лимиты и доступные модели
 
-Срез на **2026-11-29** (UTC 2026-11-29T07:39:37+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
+Срез на **2026-11-30** (UTC 2026-11-30T14:02:52+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
 
 ## 1. Что даёт бесплатный план
 
@@ -145,11 +145,23 @@
 | `@cf/microsoft/resnet-50` | Прочее | — | — | — | да |
 | `@cf/moondream/moondream3.1-9B-A2B` | Прочее | 27273 | 90909 | 314 | да |
 
-## 6. Акции и источники
+## 6. m2m100 — переводчик из MAX
+
+| Параметр | Значение |
+| :--- | :--- |
+| Batch API | Yes |
+| Схема BatchInput | есть |
+| Zero data retention | Yes |
+| Unit Pricing | $0.342 per M input tokens, $0.342 per M output tokens |
+
+Параметры: `text`, `source_lang`, `target_lang`, `request_id`.
+
+## 7. Акции и источники
 
 - `@cf/cloudflare/clairic` costs $0.100 per M input tokens (9091 neurons) until December 1, 2026. From December 1, 2026, it costs $0.240 per M input tokens (21818 neurons). `@cf/cloudflare/clairic-flash` stays at $0.100 per M input tokens.
 
 - `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `79d82e323787…`
 - `limits`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/limits.mdx — sha256 `5e549327a4b7…`
 - `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `169c2de531a7…`
+- `m2m100`: https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md — sha256 `e04045e21756…`
 - Индекс страниц Workers AI в docs: 133
