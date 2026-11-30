@@ -1,18 +1,18 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **29.11.2026 12:47 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **30.11.2026 11:10 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **300**
 
-Открытых задач: 182 · просрочено: **18** · сделано: 118
+Открытых задач: 163 · просрочено: **1** · сделано: 137
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
 | [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 29.11 12:48 | 1 | 0 | 0 |
 | [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 29.11 12:48 | 1 | 0 | 1 |
 | [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 29.11 12:47 | 17 | 1 | 10 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 29.11 12:47 | 255 | 17 | 102 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 30.11 11:10 | 255 | 0 | 121 |
 | [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 29.11 12:47 | 4 | 0 | 1 |
 | [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 29.11 12:48 | 1 | 0 | 0 |
 | [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 29.11 12:48 | 4 | 0 | 0 |
@@ -27,33 +27,9 @@
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
-| 23.11.2026 | MAX | [AI] ИИ-инструменты для программирования: что попробовать бесплатно | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-23-ii-instrumenty-dlya-programmirovaniya.md) |
-| 23.11.2026 | MAX | [Забавное] Подпишись на Забавное, чтобы не пропустить свежие ролики 🎬 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-23-random-19265728809544.md) |
-| 24.11.2026 | MAX | [Каналы в MAX: рост и автопилот] 📊 Цифра недели: что показали наши каналы | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Каналы в MAX: рост и автопилот» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/administrator/posts/2026-11-24-cifra-nedeli.md) |
-| 24.11.2026 | MAX | [AI] Нейросеть без регистрации: проверили, кто пускает без входа | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-24-neyroset-bez-registracii-proverili-kto-puskaet.md) |
-| 24.11.2026 | MAX | [Забавное] Подпишись на Забавное — и порция юмора всегда под рукой 🎬 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-24-random-20758878095995.md) |
-| 24.11.2026 | MAX | [AI] Ставки перед IPO: что читать в чужих оценках | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-24-stavki-pered-ipo.md) |
-| 25.11.2026 | MAX | [AI] Как отличить ИИ-видео: 6 детекторов и 5 признаков | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-25-kak-otlichit-ii-video-6-detektorov.md) |
-| 25.11.2026 | MAX | [Забавное] Подпишись на канал Забавное — здесь можно улыбнуться 🎬 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-25-random-18636718475791.md) |
-| 26.11.2026 | MAX | [AI] Чат-бот в MAX: 5 проверок перед доступом | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-26-chat-bot-v-max-5-proverok.md) |
-| 26.11.2026 | MAX | [Каналы в MAX: рост и автопилот] 🛠 Что мы починили: формат постов и гейты публикации | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Каналы в MAX: рост и автопилот» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/administrator/posts/2026-11-26-chto-pochinili.md) |
-| 26.11.2026 | MAX | [Забавное] В буфете произошла драка — невозмутимость буфетчицы восхищает | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-26-random-AaB6aufjRI0.md) |
-| 27.11.2026 | MAX | [Коты, кошки и котята] На фото — герои завтрашней статьи | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-11-27-007-bengalskiy-kot-leopard-v-vashem-dome-img1.md) |
-| 27.11.2026 | MAX | [AI] ИИ для учителя: 5 приёмов, которые экономят вечер | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-27-ii-dlya-uchitelya-5-priemov.md) |
-| 27.11.2026 | MAX | [Забавное] Интересная рыба | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-27-random-AaFoeGnCRXU.md) |
 | 28.11.2026 | Konkurs | Проверить список допущенных на guo-mpk.by | сделать | подтверждение допуска к выступлению; заявки отправлены 23.11.2026, список допущенных проверить 28.11 | — |
-| 28.11.2026 | MAX | [Коты, кошки и котята] Бенгальская кошка: леопард в вашем доме | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-11-28-007-bengalskiy-kot-leopard-v-vashem-dome-p1.md) |
-| 28.11.2026 | MAX | [Забавное] Панда с малышами | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-28-random-AZ-4SS26T7w.md) |
-| 28.11.2026 | MAX | [AI] Семь AI-агентов для ПК: от кода до календаря | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-28-sem-ai-agentov-dlya-pk.md) |
 
 ## Сегодня
-
-| когда | репо | задача | статус | зачем | ссылка |
-|---|---|---|---|---|---|
-| 29.11.2026 | MAX | [Коты, кошки и котята] Фото героев завтрашней статьи | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-11-29-011-vlasti-ssha-vydelyat-15-milliona-dollarov-dlya-p-img1.md) |
-| 29.11.2026 | MAX | [Забавное] Юный пастух 1 день на работе | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-29-random-AaFYPAPuU5k.md) |
-
-## На неделю (до 06.12.2026)
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
@@ -61,6 +37,11 @@
 | 30.11.2026 | MAX | [Коты, кошки и котята] Власти США выделят 1,5 млн долларов на оценку популяции бездомных кошек в Вашинг | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-11-30-011-vlasti-ssha-vydelyat-15-milliona-dollarov-dlya-p-p1.md) |
 | 30.11.2026 | MAX | [AI] ИИ-агрегаторы: один кошелёк вместо десятка подписок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-30-ii-agregatory-odin-koshelek-vmesto-podpisok.md) |
 | 30.11.2026 | MAX | [Забавное] Мама с медвежатами на рыбалке | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-30-random-AZ_aYrh4HL0.md) |
+
+## На неделю (до 07.12.2026)
+
+| когда | репо | задача | статус | зачем | ссылка |
+|---|---|---|---|---|---|
 | 01.12.2026 | Konkurs | Заявка АЧИИ «День энергетика» на energy_nauka@mail.ru (заочная форма) | сделать | дедлайн 01.12 | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 01.12.2026 | MAX | [Коты, кошки и котята] На фото — герои завтрашнего выпуска | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-01-012-vozniknovenie-porody-sibirskih-koshek-img1.md) |
 | 01.12.2026 | MAX | [AI] Что не сработало: ИИ-редактор в браузере | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-01-chto-ne-srabotalo-ii-redaktor-v-brauzere.md) |
@@ -72,15 +53,15 @@
 | 03.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-03-010-vash-kotenok-p1.md) |
 | 05.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | дедлайн 05.12 включительно | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 05.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок: продолжение | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-05-010-vash-kotenok-p2.md) |
+| 07.12.2026 | demoexam-kip | Утвердить помесячный план подготовки к ДЭ - разбивка принята к работе, уточнить: ПЛР и ПО для задания 4, часы практики по расписанию, кто техэксперт | в работе | Срок сдвинут на 10 дней по указанию владельца 27.11.2026 (было: 2026-11-27). | [открыть](https://github.com/DimaNikolaevi4/demoexam-kip/blob/main/docs/prep-plan.md) |
+| 07.12.2026 | MAX | [Коты, кошки и котята] Все о персидских кошках! | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-07-013-vse-o-persidskih-koshkah-p1.md) |
 
-## Запланировано (позже 06.12.2026)
+## Запланировано (позже 07.12.2026)
 
-<details><summary>задач: 126 — развернуть</summary>
+<details><summary>задач: 124 — развернуть</summary>
 
 | когда | репо | задача | зачем |
 |---|---|---|---|
-| 07.12.2026 | demoexam-kip | Утвердить помесячный план подготовки к ДЭ - разбивка принята к работе, уточнить: ПЛР и ПО для задания 4, часы практики по расписанию, кто техэксперт | Срок сдвинут на 10 дней по указанию владельца 27.11.2026 (было: 2026-11-27). |
-| 07.12.2026 | MAX | [Коты, кошки и котята] Все о персидских кошках! | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 09.12.2026 | MAX | [Коты, кошки и котята] В детстве | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 10.12.2026 | demoexam-kip | Ноябрь - старт задания 1: стенд УЛС ШПН, ПЭС и монтажная схема, алгоритм, методика локализации неисправностей, пробное З1 без времени | работа с детьми по плану компетенций; материалы для студентов готовы: docs/training/Задание_1_обучение_поиск_неисправностей.docx Срок сдвинут на 10 дней по указанию владельца 27.11.2026 (было: 2026-11-30). |
 | 11.12.2026 | MAX | [Коты, кошки и котята] Локи | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
