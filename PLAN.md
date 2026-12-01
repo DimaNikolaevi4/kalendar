@@ -1,6 +1,6 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **01.12.2026 09:23 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **01.12.2026 09:30 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **302**
@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 01.12 09:14 | 1 | 0 | 0 |
 | [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 01.12 09:14 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 01.12 09:23 | 18 | 0 | 12 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 01.12 09:30 | 18 | 0 | 12 |
 | [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 01.12 09:23 | 256 | 0 | 123 |
 | [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 01.12 09:14 | 4 | 0 | 1 |
 | [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 01.12 09:14 | 1 | 0 | 0 |
@@ -42,7 +42,7 @@
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
-| 02.12.2026 | Konkurs | Проверить на guo-mpk.by ссылку для подключения к заседанию | сделать | накануне выступления 03–04.12 | — |
+| 02.12.2026 | Konkurs | Найти точную ссылку Google Meet и время заседания секции 2 на guo-mpk.by (или запросить у оргкомитета) | сделать | по положению Минска ссылка для дистанционного подключения публикуется на сайте колледжа 02.12.2026; конференция 03–04.12.2026. Нужны: 1) точная ссылка Google Meet, 2) дата и время заседания секции 2 («Гидропоника», Паталахин П. В.), 3) порядок подключения. Положение даёт только «до 5 минут на выступление», времени секций не содержит. По состоянию на 01.12 на сайте только статья-приглашение от 21.10/10.11 с формой и положением, списка допущенных и ссылки нет. Студент дома настроил доступ к Google Meet через VPN. Если ссылка не появится 02.12 — написать Ульяновой В. Г. (bntu.mgpk@gmail.com) и в техподдержку (politech@minskedu.gov.by). | — |
 | 02.12.2026 | MAX | [Коты, кошки и котята] Возникновение породы сибирских кошек | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-02-012-vozniknovenie-porody-sibirskih-koshek-p1.md) |
 | 02.12.2026 | MAX | [Забавное] Подари перо | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-02-random-AaEawDEQOxo.md) |
 | 03.12.2026 | Konkurs | Выступление Минск (Google Meet, до 5 минут, с презентацией) | сделать | заседание секции № 2 («Гидропоника»); докладчик — Паталахин Павел Владимирович (2 курс, М-21); КИП-31 на практике 23.11–19.12, онлайн-эфир 03–04.12 ведёт студент М-21 | — |
