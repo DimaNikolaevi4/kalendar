@@ -1,33 +1,29 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **30.11.2026 15:10 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **01.12.2026 09:14 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
-Обновлено планов в хабе: **13** · задач всего: **301**
+Обновлено планов в хабе: **13** · задач всего: **302**
 
-Открытых задач: 161 · просрочено: **0** · сделано: 140
+Открытых задач: 162 · просрочено: **3** · сделано: 140
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 29.11 12:48 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 29.11 12:48 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 30.11 15:10 | 18 | 0 | 12 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 30.11 13:13 | 255 | 0 | 121 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 29.11 12:47 | 4 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 29.11 12:48 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 29.11 12:48 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 29.11 12:47 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 30.11 13:13 | 8 | 0 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 29.11 12:48 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 29.11 12:48 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 29.11 12:48 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 29.11 12:48 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 01.12 09:14 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 01.12 09:14 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 01.12 09:14 | 18 | 0 | 12 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 01.12 09:14 | 256 | 3 | 121 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 01.12 09:14 | 4 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 01.12 09:14 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 01.12 09:14 | 4 | 0 | 0 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 01.12 09:14 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 01.12 09:14 | 8 | 0 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 01.12 09:14 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 01.12 09:14 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 01.12 09:14 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 01.12 09:14 | 3 | 0 | 2 |
 
 ## Просрочено
-
-пусто
-
-## Сегодня
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
@@ -35,7 +31,7 @@
 | 30.11.2026 | MAX | [AI] ИИ-агрегаторы: один кошелёк вместо десятка подписок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-11-30-ii-agregatory-odin-koshelek-vmesto-podpisok.md) |
 | 30.11.2026 | MAX | [Забавное] Мама с медвежатами на рыбалке | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-11-30-random-AZ_aYrh4HL0.md) |
 
-## На неделю (до 07.12.2026)
+## Сегодня
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
@@ -45,6 +41,12 @@
 | 01.12.2026 | MAX | [AI] Что не сработало: ИИ-редактор в браузере | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-01-chto-ne-srabotalo-ii-redaktor-v-brauzere.md) |
 | 01.12.2026 | MAX | [Забавное] Маленький аллигатор | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-01-random-AaDpA01fcXY.md) |
 | 01.12.2026 | MAX | Статья «Автопилот каналов в MAX»: прочитать черновик и утвердить | в работе | черновики готовы: docs/articles/habr-avtopilot-kanala.md и vc-korotkaya-versiya.md; нужна вычитка владельца и правка фактов от первого лица 30.11.2026: черновик отправлен в канал «календарь» тремя частями (mid.ffffb629582f9aa301a22beb17b6371b, mid.ffffb629582f9aa301a22beb1d244960, mid.ffffb629582f9aa301a22beb224145d6); ждём прочтения и «ок» владельца. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/articles/README.md) |
+| 01.12.2026 | MAX | [ainow] Разработка контент-плана на основе метрик канала и данных Wordstat | в работе | Решение владельца 01.12: подготовить контент-план ainow, опираясь на показатели канала и снятые частоты запросов Wordstat. План должен закрыть дыру после 02.12 (утверждённых постов нет: 06.12 и 13.12 — черновики). Источники: local/ainow-wordstat-2026-11-12.md (частоты за 10.09–09.10.2026), local/stats-report-ainow.txt и хостинг /0s3/blogger-data/stats/ (метрики канала), stores roles/blogger/channels/ainow/posts/ и roles/blogger/channels/ainow/style.md. Промт для нейросети: docs/prompts/ainow-content-plan-prompt.md. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/prompts/ainow-content-plan-prompt.md) |
+
+## На неделю (до 08.12.2026)
+
+| когда | репо | задача | статус | зачем | ссылка |
+|---|---|---|---|---|---|
 | 02.12.2026 | Konkurs | Проверить на guo-mpk.by ссылку для подключения к заседанию | сделать | накануне выступления 03–04.12 | — |
 | 02.12.2026 | MAX | [Коты, кошки и котята] Возникновение породы сибирских кошек | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-02-012-vozniknovenie-porody-sibirskih-koshek-p1.md) |
 | 02.12.2026 | MAX | [Забавное] Подари перо | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-02-random-AaEawDEQOxo.md) |
@@ -54,7 +56,7 @@
 | 05.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок: продолжение | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-05-010-vash-kotenok-p2.md) |
 | 07.12.2026 | MAX | [Коты, кошки и котята] Все о персидских кошках! | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-07-013-vse-o-persidskih-koshkah-p1.md) |
 
-## Запланировано (позже 07.12.2026)
+## Запланировано (позже 08.12.2026)
 
 <details><summary>задач: 124 — развернуть</summary>
 
