@@ -9,19 +9,19 @@
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 04.12 11:16 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 04.12 11:16 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 04.12 11:16 | 33 | 0 | 17 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 04.12 11:17 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 04.12 11:17 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 04.12 11:17 | 33 | 0 | 17 |
 | [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 04.12 11:16 | 257 | 4 | 126 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 04.12 11:16 | 4 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 04.12 11:16 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 04.12 11:16 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 04.12 11:16 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 04.12 11:16 | 8 | 0 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 04.12 11:16 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 04.12 11:16 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 04.12 11:16 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 04.12 11:16 | 3 | 0 | 2 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 04.12 11:17 | 4 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 04.12 11:17 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 04.12 11:17 | 4 | 0 | 0 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 04.12 11:17 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 04.12 11:17 | 8 | 0 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 04.12 11:17 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 04.12 11:17 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 04.12 11:17 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 04.12 11:17 | 3 | 0 | 2 |
 
 ## Просрочено
 
@@ -38,7 +38,7 @@
 |---|---|---|---|---|---|
 | 04.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | статья подготовлена 03.12.2026 (`Корнев.docx`, 4 стр., рисунок-чертёж, сборка `build_article.py`); 04.12.2026 решение владельца: отправить сегодня на energy_nauka@mail.ru — это одна из двух основных задач дня. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 04.12.2026 | Konkurs | «Инносоциум»: выбрать другого студента 18+ (у Логинова В. А. нет 18 лет) | сделать | 04.12.2026 подтверждено владельцем: Логинову В. А. нет 18 лет, по положению заявитель строго 18–35 — нужен другой студент 18+; паспорт заявки `Innosocium-2027/README.md` обновить после выбора. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/README.md) |
-| 04.12.2026 | Konkurs | Заполнить анкету наставника на esim.firpo.ru | сделать | 04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/https%3A//esim.firpo.ru/user/profile/edit/1559762/job) |
+| 04.12.2026 | Konkurs | Заполнить анкету наставника на esim.firpo.ru | сделать | 04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job | — |
 
 ## На неделю (до 11.12.2026)
 
