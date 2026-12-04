@@ -1,50 +1,49 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **04.12.2026 11:08 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **04.12.2026 11:16 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
-Обновлено планов в хабе: **13** · задач всего: **320**
+Обновлено планов в хабе: **13** · задач всего: **318**
 
-Открытых задач: 169 · просрочено: **8** · сделано: 150
+Открытых задач: 167 · просрочено: **4** · сделано: 150
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 04.12 11:09 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 04.12 11:09 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 04.12 11:08 | 35 | 4 | 17 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 04.12 11:08 | 257 | 4 | 126 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 04.12 11:08 | 4 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 04.12 11:08 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 04.12 11:08 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 04.12 11:08 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 04.12 11:08 | 8 | 0 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 04.12 11:08 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 04.12 11:09 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 04.12 11:09 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 04.12 11:08 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 04.12 11:16 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 04.12 11:16 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 04.12 11:16 | 33 | 0 | 17 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 04.12 11:16 | 257 | 4 | 126 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 04.12 11:16 | 4 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 04.12 11:16 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 04.12 11:16 | 4 | 0 | 0 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 04.12 11:16 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 04.12 11:16 | 8 | 0 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 04.12 11:16 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 04.12 11:16 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 04.12 11:16 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 04.12 11:16 | 3 | 0 | 2 |
 
 ## Просрочено
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
 | 01.12.2026 | MAX | [ainow] Разработка контент-плана на основе метрик канала и данных Wordstat | в работе | Решение владельца 01.12: подготовить контент-план ainow, опираясь на показатели канала и снятые частоты запросов Wordstat. План должен закрыть дыру после 02.12 (утверждённых постов нет: 06.12 и 13.12 — черновики). Источники: local/ainow-wordstat-2026-11-12.md (частоты за 10.09–09.10.2026), local/stats-report-ainow.txt и хостинг /0s3/blogger-data/stats/ (метрики канала), stores roles/blogger/channels/ainow/posts/ и roles/blogger/channels/ainow/style.md. Промт для нейросети: docs/prompts/ainow-content-plan-prompt.md. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/prompts/ainow-content-plan-prompt.md) |
-| 02.12.2026 | Konkurs | 🔴 КРАСНАЯ ЗОНА: найти точную ссылку Google Meet и время заседания секции 2 на guo-mpk.by (или запросить у оргкомитета) | сделать | по положению Минска ссылка для дистанционного подключения публикуется на сайте колледжа 02.12.2026; конференция 03–04.12.2026. Нужны: 1) точная ссылка Google Meet, 2) дата и время заседания секции 2 («Гидропоника», Паталахин П. В.), 3) порядок подключения. Положение даёт только «до 5 минут на выступление», времени секций не содержит. По состоянию на 01.12 на сайте только статья-приглашение от 21.10/10.11 с формой и положением, списка допущенных и ссылки нет. Студент дома настроил доступ к Google Meet через VPN. Если ссылка не появится 02.12 — написать Ульяновой В. Г. (bntu.mgpk@gmail.com) и в техподдержку (politech@minskedu.gov.by). 01.12 решение владельца: задача переведена в КРАСНУЮ ЗОНУ — без ссылки и времени невозможно подключиться 03–04.12; не подключившийся исключается из конференции вместе с дипломом участника. Запись в канал «календарь»: mid.ffffb629582f9aa301a230664b226804.  🔎 **02.12.2026, 07:00 МСК — проверка сайта:** на https://guo-mpk.by/ ссылки на подключение 2026 года ещё нет. Последняя запись сайта — 26.11.2026; страница конференции (id 52258) обновлена 10.11.2026. Найдена только аналогичная запись 2023 года (https://guo-mpk.by/npk-molodyozh-21-go-veka-informacziya-dlya-distanczionnogo-podklyucheniya/): там секция 2 шла в первый день в 09:00, ссылка Google Meet публиковалась отдельной записью. Для 2026 года ориентир: секция 2 — 03.12, начало, вероятно, 09:00 (не подтверждено). Автопроверка сайта — сегодня 10:53; если ссылка не появится до конца дня, писать Ульяновой В. Г. (bntu.mgpk@gmail.com) и в техподдержку (politech@minskedu.gov.by) — текст письма подготовить, отправляет владелец.  **02.12.2026 (повторная проверка сайта):** - Конференция «Молодёжь 21 века» (НПК, секция 2 «Гидропоника», Паталахин П. В.) — страница https://guo-mpk.by/3-4-dekabrya-2026-goda-priglashaem-prinyat-uchastie-v-npk-molodezh-21-veka/ (запись WP id=52258, опубликована 21.10.2026, изменена 10.11.2026). - Meet-ссылка на странице/в анонсе **не обнаружена**; Google-форма регистрации (docs.google.com/forms/d/1MnTP-eJEVpR9QsaMDgiGZ8sOP6BtRT0kQuuQKt_IEpo) **закрыта**; PDF положения (wp-content/uploads/2026/10/polozhenie_o_nauchno_prakticheskoj_konferenczii-1.pdf) — скан без текстового слоя; в REST API (wp/v2/mec-events) конференции как события нет. - **ВЫВОД: красная зона не закрыта — ссылка Meet и/или время секции 2 до сих пор не найдены.**   **02.12.2026 (проверка браузерным ИИ-агентом, Alice — https://alice.yandex.ru/):** агент тоже не нашел ссылку Google Meet и время заседания секции 2. Поэтому задача оставлена в КРАСНОЙ ЗОНЕ; дальнейший контур — мониторинг через агента и, при отсутствии — запрос у организаторов (готовый текст: `Minsk/docs/08_pismo-zapros-ssylki-meet-2026.md`). | — |
 | 02.12.2026 | MAX | [Коты, кошки и котята] Возникновение породы сибирских кошек | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-02-012-vozniknovenie-porody-sibirskih-koshek-p1.md) |
 | 02.12.2026 | MAX | [Забавное] Подари перо | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-02-random-AaEawDEQOxo.md) |
-| 03.12.2026 | Konkurs | Выступление Минск (Google Meet, до 5 минут, с презентацией) | сделать | заседание секции № 2 («Гидропоника»); докладчик — Паталахин Павел Владимирович (2 курс, М-21); КИП-31 на практике 23.11–19.12, онлайн-эфир 03–04.12 ведёт студент М-21 | — |
-| 03.12.2026 | Konkurs | 🔴 КРАСНАЯ ЗОНА (резерв): письма Ульяновой В. Г. / техподдержке при отсутствии ссылки Google Meet | сделать | Сегодня (02.12) проверено: ссылка Google Meet и/или время заседания секции 2 на guo-mpk.by отсутствуют (последняя запись сайта — 26.11; аналог 2023 года найден, для 2026 года ориентир секция 2 — 03.12, начало, вероятно, 09:00). Резервный шаг: если ссылка не появится до конца 02.12 — письмо Ульяновой В. Г. (bntu.mgpk@gmail.com) + техподдержке (politech@minskedu.gov.by). Конференция 03–04.12.2026, выступление — до 5 минут (заочная форма уже выбрана, задача отправлена). | — |
-| 03.12.2026 | Konkurs | «Инносоциум»: уточнить возраст Логинова В. А. / выбрать другого студента 18+ | сделать | Сегодня (02.12) обсуждалось: возраст Логинова В. А. — жёсткий порог «Инносоциума» (18–35 лет), владелец сейчас не может ответить и просит включить в план задачу на завтра. Владелец: если 18 лет не достигнут — искать другого студента 18+. Действия: уточнить возраст по паспорту Логинова; если < 18 — подобрать студента 18+ из М-21/КИП-31/С-21/ОТП-41; собрать заявку от нового студента. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/README.md) |
 | 03.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-03-010-vash-kotenok-p1.md) |
 
 ## Сегодня
 
-пусто
+| когда | репо | задача | статус | зачем | ссылка |
+|---|---|---|---|---|---|
+| 04.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | статья подготовлена 03.12.2026 (`Корнев.docx`, 4 стр., рисунок-чертёж, сборка `build_article.py`); 04.12.2026 решение владельца: отправить сегодня на energy_nauka@mail.ru — это одна из двух основных задач дня. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
+| 04.12.2026 | Konkurs | «Инносоциум»: выбрать другого студента 18+ (у Логинова В. А. нет 18 лет) | сделать | 04.12.2026 подтверждено владельцем: Логинову В. А. нет 18 лет, по положению заявитель строго 18–35 — нужен другой студент 18+; паспорт заявки `Innosocium-2027/README.md` обновить после выбора. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/README.md) |
+| 04.12.2026 | Konkurs | Заполнить анкету наставника на esim.firpo.ru | сделать | 04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/https%3A//esim.firpo.ru/user/profile/edit/1559762/job) |
 
 ## На неделю (до 11.12.2026)
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
-| 05.12.2026 | Konkurs | Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru | сделать | дедлайн 05.12 включительно. Статья по теме «Охладительная установка на элементе Пельтье», студент Корнев Евгений Владимирович (М-21), направление № 4.  ✅ **01.12.2026 — подготовлена черновая статья** (читаемая версия: Zernograd-Energo-2026/читаемая-статья-Корнев.md; DOCX: Zernograd-Energo-2026/Корнев_Охладительная_установка_на_элементе_Пельтье.docx; черновик письма: Zernograd-Energo-2026/письмо-АЧИИ-статья-Корнев.md). Отправка — до 05.12.2026 включительно; содержание (эксперименты, параметры, UDC, литература) — на доработке владельца. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Zernograd-Energo-2026/README.md) |
 | 05.12.2026 | MAX | [Коты, кошки и котята] Ваш котенок: продолжение | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-05-010-vash-kotenok-p2.md) |
 | 07.12.2026 | MAX | [Коты, кошки и котята] Все о персидских кошках! | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-07-013-vse-o-persidskih-koshkah-p1.md) |
 | 08.12.2026 | Konkurs | 🟡 Обсудить темы работ на конкурсы: Вернадский и СИБИТ | запланировано | Обсудить с владельцем темы до подготовки текстов. 1) Вернадский — работа студента 1–2 курса до 18 лет, направления «Математика и информатика», «Компьютерное моделирование», «Физика и астрономия»; приём 20.12.2026–15.01.2027. 2) СИБИТ — НИР до 20 стр., направления «IT и бизнес» или «Технические решения социальных проблем»; дедлайн 15.01.2027. После выбора темы — собрать тексты и подать. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/docs/poisk-konkursov-kriterii.md) |
