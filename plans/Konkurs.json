@@ -1,6 +1,6 @@
 {
   "repo": "Konkurs",
-  "updated_at": "2026-12-04T11:16:03+03:00",
+  "updated_at": "2026-12-04T11:16:53+03:00",
   "source_file": "E:\\github\\Konkurs\\plan.json",
   "tasks": [
     {
@@ -328,7 +328,7 @@
       "time": null,
       "status": "todo",
       "why": "04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job",
-      "link": "https://esim.firpo.ru/user/profile/edit/1559762/job",
+      "link": "",
       "source": "owner"
     }
   ]
