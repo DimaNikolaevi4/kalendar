@@ -1,6 +1,6 @@
 {
   "repo": "Konkurs",
-  "updated_at": "2026-12-04T12:17:26+03:00",
+  "updated_at": "2026-12-04T12:31:54+03:00",
   "source_file": "E:\\github\\Konkurs\\plan.json",
   "tasks": [
     {
@@ -326,8 +326,8 @@
       "title": "Заполнить анкету наставника на esim.firpo.ru",
       "when": "2026-12-04",
       "time": null,
-      "status": "todo",
-      "why": "04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job",
+      "status": "done",
+      "why": "04.12.2026 решение владельца: выполнить сегодня — вторая из двух основных задач дня; профиль https://esim.firpo.ru/user/profile/edit/1559762/job ✅ 04.12.2026: анкета наставника заполнена, задача выполнена.",
       "link": "",
       "source": "owner"
     }
