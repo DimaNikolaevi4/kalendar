@@ -1,6 +1,6 @@
 {
   "repo": "Konkurs",
-  "updated_at": "2026-12-04T11:17:00+03:00",
+  "updated_at": "2026-12-04T12:17:18+03:00",
   "source_file": "E:\\github\\Konkurs\\plan.json",
   "tasks": [
     {
@@ -108,8 +108,8 @@
       "title": "Статья АЧИИ «День энергетика» (≤4 стр., стандарт АЧИИ) на energy_nauka@mail.ru",
       "when": "2026-12-04",
       "time": null,
-      "status": "todo",
-      "why": "статья подготовлена 03.12.2026 (`Корнев.docx`, 4 стр., рисунок-чертёж, сборка `build_article.py`); 04.12.2026 решение владельца: отправить сегодня на energy_nauka@mail.ru — это одна из двух основных задач дня.",
+      "status": "done",
+      "why": "статья подготовлена 03.12.2026 (`Корнев.docx`, 4 стр., рисунок-чертёж, сборка `build_article.py`); 04.12.2026 решение владельца: отправить сегодня на energy_nauka@mail.ru — это одна из двух основных задач дня. ✅ 04.12.2026: статья отправлена на energy_nauka@mail.ru с mitibar@rambler.ru, ждём подтверждения получения.",
       "link": "Zernograd-Energo-2026/README.md",
       "source": "owner"
     },
