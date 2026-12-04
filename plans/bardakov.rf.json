@@ -1,6 +1,6 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-04T12:45:27+03:00",
+  "updated_at": "2026-12-04T12:56:31+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
     {
@@ -39,7 +39,7 @@
       "when": "2026-12-15",
       "time": null,
       "status": "todo",
-      "why": "главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи",
+      "why": "главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually.",
       "link": "",
       "source": "owner"
     }
