@@ -1,6 +1,6 @@
 # Cloudflare Workers AI — лимиты и доступные модели
 
-Срез на **2026-11-30** (UTC 2026-11-30T14:02:52+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
+Срез на **2026-12-07** (UTC 2026-12-07T14:08:19+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
 
 ## 1. Что даёт бесплатный план
 
@@ -162,6 +162,6 @@
 
 - `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `79d82e323787…`
 - `limits`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/limits.mdx — sha256 `5e549327a4b7…`
-- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `169c2de531a7…`
-- `m2m100`: https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md — sha256 `e04045e21756…`
-- Индекс страниц Workers AI в docs: 133
+- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `163818059d30…`
+- `m2m100`: https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md — sha256 `6ab4343aef3b…`
+- Индекс страниц Workers AI в docs: 134
