@@ -1,6 +1,6 @@
 {
   "repo": "MAX",
-  "updated_at": "2026-12-07T19:07:29+03:00",
+  "updated_at": "2026-12-07T19:46:27+03:00",
   "source_file": "E:\\github\\MAX\\plan.json",
   "tasks": [
     {
@@ -1198,7 +1198,7 @@
       "title": "[Коты, кошки и котята] Ваш котенок: продолжение",
       "when": "2026-12-05",
       "time": null,
-      "status": "scheduled",
+      "status": "done",
       "why": "публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята»",
       "link": "roles/blogger/channels/catden/posts/2026-12-05-010-vash-kotenok-p2.md",
       "source": "auto"
@@ -1228,7 +1228,7 @@
       "title": "[Забавное] Я не кусал",
       "when": "2026-12-05",
       "time": null,
-      "status": "scheduled",
+      "status": "done",
       "why": "публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное»",
       "link": "roles/blogger/channels/zabava/posts/2026-12-05-random-AaDix8v8ewI.md",
       "source": "auto"
@@ -1248,7 +1248,7 @@
       "title": "[Забавное] Царю большая игрушка",
       "when": "2026-12-06",
       "time": null,
-      "status": "scheduled",
+      "status": "done",
       "why": "публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное»",
       "link": "roles/blogger/channels/zabava/posts/2026-12-06-random-AaDomxdQXFM.md",
       "source": "auto"
