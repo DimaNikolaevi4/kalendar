@@ -1,6 +1,6 @@
 {
   "repo": "MAX",
-  "updated_at": "2026-12-07T19:58:31+03:00",
+  "updated_at": "2026-12-07T20:36:52+03:00",
   "source_file": "E:\\github\\MAX\\plan.json",
   "tasks": [
     {
@@ -1258,7 +1258,7 @@
       "title": "[Коты, кошки и котята] Все о персидских кошках!",
       "when": "2026-12-07",
       "time": null,
-      "status": "scheduled",
+      "status": "done",
       "why": "публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята»",
       "link": "roles/blogger/channels/catden/posts/2026-12-07-013-vse-o-persidskih-koshkah-p1.md",
       "source": "auto"
