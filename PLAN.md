@@ -1,41 +1,36 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **07.12.2026 20:36 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **08.12.2026 09:21 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **341**
 
-Открытых задач: 185 · просрочено: **1** · сделано: 156
+Открытых задач: 185 · просрочено: **2** · сделано: 156
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 07.12 20:37 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 07.12 20:37 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 07.12 20:36 | 53 | 0 | 21 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 07.12 20:36 | 261 | 1 | 128 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 07.12 20:36 | 3 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 07.12 20:36 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 07.12 20:36 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 07.12 20:36 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 07.12 20:36 | 8 | 0 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 07.12 20:36 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 07.12 20:37 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 07.12 20:37 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 07.12 20:36 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 08.12 09:21 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 08.12 09:21 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 08.12 09:21 | 53 | 0 | 21 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 08.12 09:21 | 261 | 2 | 128 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 08.12 09:21 | 3 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 08.12 09:21 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 08.12 09:21 | 4 | 0 | 0 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 08.12 09:21 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 08.12 09:21 | 8 | 0 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 08.12 09:21 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 08.12 09:21 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 08.12 09:21 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 08.12 09:21 | 3 | 0 | 2 |
 
 ## Просрочено
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
 | 01.12.2026 | MAX | [ainow] Разработка контент-плана на основе метрик канала и данных Wordstat | в работе | Решение владельца 01.12: подготовить контент-план ainow, опираясь на показатели канала и снятые частоты запросов Wordstat. 04.12.2026: посты на 04.12 и 05.12 подготовлены, дальше утверждённых постов нет — план закрывает дыру с 06.12. Источники: local/ainow-wordstat-2026-11-12.md (частоты за 10.09–09.10.2026), local/stats-report-ainow.txt и хостинг /0s3/blogger-data/stats/ (метрики канала), посты roles/blogger/channels/ainow/posts/ и style.md канала. Промт для нейросети: docs/prompts/ainow-content-plan-prompt.md. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/prompts/ainow-content-plan-prompt.md) |
-
-## Сегодня
-
-| когда | репо | задача | статус | зачем | ссылка |
-|---|---|---|---|---|---|
 | 07.12.2026 | MAX | [Забавное] Делись с ближними | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-07-random-AaEgcCkOLqY.md) |
 
-## На неделю (до 14.12.2026)
+## Сегодня
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
@@ -48,6 +43,11 @@
 | 08.12.2026 | Konkurs | «Инносоциум»: число студентов с ОВЗ в СИТ в 2026/27 (учебная часть) | запланировано | В обосновании актуальности стоит плейсхолдер [N]: «по адаптированным программам обучается [N] студентов с ОВЗ». Число нужно из учебной части. Плюс факты об инклюзивной работе техникума (с какого года, какие программы и мероприятия, участие в «Абилимпикс») — для поля «Опыт» и письма СИТ. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/zayavka.md) |
 | 08.12.2026 | Konkurs | «Инносоциум»: студент меняет телефон и e-mail в профиле Добро.рф | запланировано | Поля «Телефон» и e-mail в анкете не редактируются — откатываются к профилю. Верные контакты: +7 916 404-29-24, denis.kleyman09@mail.ru. Менять только в настройках профиля Добро.рф (делает сам студент). | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/anketa-zapolnenie.md) |
 | 08.12.2026 | MAX | [Забавное] Убежала | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-08-random-AaEgbxyQfzQ.md) |
+
+## На неделю (до 15.12.2026)
+
+| когда | репо | задача | статус | зачем | ссылка |
+|---|---|---|---|---|---|
 | 09.12.2026 | Konkurs | 🟡 Обсудить грантовые заявки: «Инносоциум» и «Профессионалы СПО 2.0» | запланировано | Обсудить с владельцем две заявки первой волны. 1) «Профессионалы СПО 2.0» — ЦОК по МДК 03.02 «Программирование контроллера и отладка системы шин» (КИП-31, 3 курс, 120 ч): согласовать дисциплину и объём материалов, дедлайн 01.04.2027. 2) «Инносоциум» — грант 400 000 ₽ студенту 18+ (студенты есть на 1–2 и 3 курсе): выбрать студента и тему проекта; варианты — «Инклюзивное общество» (адаптивный ИИ-тренажёр по электротехнике для людей с ОВЗ) или «Обучение служением» (ИИ-помощник для обучения профессии), дедлайн 29.01.2027, онлайн-питчинг 24.03.2027. Т-Банк «Вклад в поколение» закрыт: нужны математика/информатика/физика у 1 курса. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/docs/poisk-grantov-kriterii.md) |
 | 09.12.2026 | Konkurs | «Инносоциум»: подпись письма поддержки у директора СИТ | запланировано | 09.12.2026 (решение владельца 07.12): подписать письмо на фирменном бланке, поставить печать, скан в PDF. Подписанный документ идёт в блок «Соглашения и письма от партнеров» анкеты Добро.рф. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/plan-usileniya.md) |
 | 09.12.2026 | MAX | [Коты, кошки и котята] В детстве | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-09-009-v-detstve-p1.md) |
@@ -63,18 +63,18 @@
 | 13.12.2026 | MAX | [Забавное] Дайте таблеток от жадности и побольше | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-13-random-AaEp91UKR44.md) |
 | 14.12.2026 | MAX | [Коты, кошки и котята] Гималайские кошки | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-14-016-gimalayskie-koshki-p1.md) |
 | 14.12.2026 | MAX | [Забавное] Обед | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-14-random-AaDipILTDzs.md) |
+| 15.12.2026 | bardakov.rf | Электронный вариант портфолио (главный результат) + грамоты по папкам: личные отдельно, студентов отдельно - красная зона | сделать | главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually. | — |
+| 15.12.2026 | Konkurs | «Инносоциум»: финальные тексты 8 полей после вычитки владельцем | запланировано | После подстановки числа студентов с ОВЗ и опыта техникума в инклюзии — вычитка владельцем и фиксация текстов в `zayavka.md` и `anketa-zapolnenie.md`. Проверить: длина ≤ 3000, отсутствие противоречий с календарём и сметой, запрещённые организации, отсутствие утверждений о работающем прототипе. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/anketa-zapolnenie.md) |
+| 15.12.2026 | MAX | [Коты, кошки и котята] На фото — герои завтрашней статьи | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-15-014-vy-gotovy-zavesti-koshku-img1.md) |
+| 15.12.2026 | MAX | [Забавное] Акробатика | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-15-random-AaDmvOyDWiA.md) |
+| 15.12.2026 | MAX | Статья «Автопилот каналов в MAX»: прочитать черновик и утвердить | в работе | черновики готовы: docs/articles/habr-avtopilot-kanala.md и vc-korotkaya-versiya.md; нужна вычитка владельца и правка фактов от первого лица 30.11.2026: черновик отправлен в канал «календарь» тремя частями (mid.ffffb629582f9aa301a22beb17b6371b, mid.ffffb629582f9aa301a22beb1d244960, mid.ffffb629582f9aa301a22beb224145d6); ждём прочтения и «ок» владельца. 02.12.2026: публикация перенесена на 17.12, поэтому вычитка и «ок» нужны до 15.12. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/articles/README.md) |
 
-## Запланировано (позже 14.12.2026)
+## Запланировано (позже 15.12.2026)
 
-<details><summary>задач: 141 — развернуть</summary>
+<details><summary>задач: 136 — развернуть</summary>
 
 | когда | репо | задача | зачем |
 |---|---|---|---|
-| 15.12.2026 | bardakov.rf | Электронный вариант портфолио (главный результат) + грамоты по папкам: личные отдельно, студентов отдельно - красная зона | главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually. |
-| 15.12.2026 | Konkurs | «Инносоциум»: финальные тексты 8 полей после вычитки владельцем | После подстановки числа студентов с ОВЗ и опыта техникума в инклюзии — вычитка владельцем и фиксация текстов в `zayavka.md` и `anketa-zapolnenie.md`. Проверить: длина ≤ 3000, отсутствие противоречий с календарём и сметой, запрещённые организации, отсутствие утверждений о работающем прототипе. |
-| 15.12.2026 | MAX | [Коты, кошки и котята] На фото — герои завтрашней статьи | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
-| 15.12.2026 | MAX | [Забавное] Акробатика | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» |
-| 15.12.2026 | MAX | Статья «Автопилот каналов в MAX»: прочитать черновик и утвердить | черновики готовы: docs/articles/habr-avtopilot-kanala.md и vc-korotkaya-versiya.md; нужна вычитка владельца и правка фактов от первого лица 30.11.2026: черновик отправлен в канал «календарь» тремя частями (mid.ffffb629582f9aa301a22beb17b6371b, mid.ffffb629582f9aa301a22beb1d244960, mid.ffffb629582f9aa301a22beb224145d6); ждём прочтения и «ок» владельца. 02.12.2026: публикация перенесена на 17.12, поэтому вычитка и «ок» нужны до 15.12. |
 | 16.12.2026 | MAX | [Коты, кошки и котята] Вы готовы завести кошку? | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 17.12.2026 | MAX | [Коты, кошки и котята] Фото героев завтрашней статьи | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 18.12.2026 | Konkurs | «Инносоциум»: собраны подписанные письма поддержки (СИТ + партнёры) | Собрать подписанные и заверенные печатью письма, сканы в PDF, проверить читаемость и наличие подписи/печати. Блок «Соглашения и письма от партнеров» анкеты принимает PDF. |
