@@ -25,11 +25,11 @@
 
 ## clairic: вызов напрямую (PowerShell 5.1)
 
-Токен читается **только** из gitignored `E:\github\ai.txt` (строка `cfut_...`), в git и отчёты не попадает.
+Токен читается **только** из файла секретов `E:\github\secrets\ai.txt` (вне git, строка `cfut_...`), в git и отчёты не попадает.
 
 ```powershell
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$token = (Get-Content 'E:\github\ai.txt' | Where-Object { $_ -match '^cfut_' } | Select-Object -First 1).Trim()
+$token = (Get-Content 'E:\github\secrets\ai.txt' | Where-Object { $_ -match '^cfut_' } | Select-Object -First 1).Trim()
 $acc = '914c784ab306fa4f9e07e498b73913b3'
 $body = @{
   model = 'clairic'

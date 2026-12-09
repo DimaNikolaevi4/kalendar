@@ -72,7 +72,7 @@ py roles\blogger\tools\gptoss_news_post.py --news local\gptoss-news\<дата>-n
 ```
 
 Модель: `@cf/openai/gpt-oss-120b`, Cloudflare Workers AI. Токен читается **только**
-из gitignored `E:\github\ai.txt` / `local\cf_config.json`; в git, посты и отчёты
+из `E:\github\secrets\ai.txt` (вне git) / `local\cf_config.json`; в git, посты и отчёты
 он не попадает ни при каких обстоятельствах. Сырой вывод сохраняется в
 gitignored `local/`, служебный блок `---DECISION---` отделяется от текста поста.
 
