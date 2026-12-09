@@ -1,34 +1,33 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **09.12.2026 10:36 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **09.12.2026 10:50 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **341**
 
-Открытых задач: 185 · просрочено: **11** · сделано: 156
+Открытых задач: 183 · просрочено: **9** · сделано: 158
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 09.12 10:36 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 09.12 10:36 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 09.12 10:36 | 53 | 8 | 21 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 09.12 10:36 | 261 | 3 | 128 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 09.12 10:36 | 3 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 09.12 10:36 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 09.12 10:36 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 09.12 10:36 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 09.12 10:36 | 8 | 0 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 09.12 10:36 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 09.12 10:36 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 09.12 10:36 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 09.12 10:36 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 09.12 10:50 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 09.12 10:50 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 09.12 10:50 | 53 | 8 | 21 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 09.12 10:50 | 261 | 1 | 130 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 09.12 10:50 | 3 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 09.12 10:50 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 09.12 10:50 | 4 | 0 | 0 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 09.12 10:50 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 09.12 10:50 | 8 | 0 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 09.12 10:50 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 09.12 10:50 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 09.12 10:50 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 09.12 10:50 | 3 | 0 | 2 |
 
 ## Просрочено
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
 | 01.12.2026 | MAX | [ainow] Разработка контент-плана на основе метрик канала и данных Wordstat | в работе | Решение владельца 01.12: подготовить контент-план ainow, опираясь на показатели канала и снятые частоты запросов Wordstat. 04.12.2026: посты на 04.12 и 05.12 подготовлены, дальше утверждённых постов нет — план закрывает дыру с 06.12. Источники: local/ainow-wordstat-2026-11-12.md (частоты за 10.09–09.10.2026), local/stats-report-ainow.txt и хостинг /0s3/blogger-data/stats/ (метрики канала), посты roles/blogger/channels/ainow/posts/ и style.md канала. Промт для нейросети: docs/prompts/ainow-content-plan-prompt.md. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/prompts/ainow-content-plan-prompt.md) |
-| 07.12.2026 | MAX | [Забавное] Делись с ближними | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-07-random-AaEgcCkOLqY.md) |
 | 08.12.2026 | Konkurs | 🟡 Обсудить темы работ на конкурсы: Вернадский и СИБИТ | запланировано | Обсудить с владельцем темы до подготовки текстов. 1) Вернадский — работа студента 1–2 курса до 18 лет, направления «Математика и информатика», «Компьютерное моделирование», «Физика и астрономия»; приём 20.12.2026–15.01.2027. 2) СИБИТ — НИР до 20 стр., направления «IT и бизнес» или «Технические решения социальных проблем»; дедлайн 15.01.2027. После выбора темы — собрать тексты и подать. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/docs/poisk-konkursov-kriterii.md) |
 | 08.12.2026 | Konkurs | «Инносоциум»: смета — ноутбук контура закупает и оформляет СИТ, нужны КП для обоснования статьи | запланировано | Решение владельца 07.12.2026: оборудование покупает техникум, суммы сметы не меняются, оборудование остаётся на балансе СИТ и используется в проекте. 08.12: собрать 2–3 коммерческих предложения или скриншота цен на ноутбук контура (32 ГБ, 1 ТБ SSD; сумма — по пересчёту сметы: 140 000 или 200 000 ₽) с датой и источником, чтобы обосновать строку. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/zayavka.md) |
 | 08.12.2026 | Konkurs | «Инносоциум»: письма поддержки партнёров — школы и техникумы (шаблоны готовы) | запланировано | Шаблоны в DOCX готовы 07.12: `Письмо_поддержки_партнёра.docx` (универсальный для школы/техникума) и `Письмо_поддержки_СИТ.docx` (база проекта). 08.12: подставить точные наименования организаций, ФИО директоров, данные об обучающихся с ОВЗ и контактные лица, разложить по отдельным файлам под каждую подпись. Письма закрывают критерии «Компетентность» и «Ресурсная база» — сейчас самые слабые места заявки. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/plan-usileniya.md) |
@@ -37,7 +36,6 @@
 | 08.12.2026 | Konkurs | «Инносоциум»: ссылка на соцсеть для шага 2 анкеты (ВК/ОК/Telegram) | запланировано | Обязательное поле шага 2 анкеты на Добро.рф — без него шаг не сохраняется. Нужна хотя бы одна ссылка: ВКонтакте, Одноклассники или Telegram. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/anketa-zapolnenie.md) |
 | 08.12.2026 | Konkurs | «Инносоциум»: число студентов с ОВЗ в СИТ в 2026/27 (учебная часть) | запланировано | В обосновании актуальности стоит плейсхолдер [N]: «по адаптированным программам обучается [N] студентов с ОВЗ». Число нужно из учебной части. Плюс факты об инклюзивной работе техникума (с какого года, какие программы и мероприятия, участие в «Абилимпикс») — для поля «Опыт» и письма СИТ. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/zayavka.md) |
 | 08.12.2026 | Konkurs | «Инносоциум»: студент меняет телефон и e-mail в профиле Добро.рф | запланировано | Поля «Телефон» и e-mail в анкете не редактируются — откатываются к профилю. Верные контакты: +7 916 404-29-24, denis.kleyman09@mail.ru. Менять только в настройках профиля Добро.рф (делает сам студент). | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/anketa-zapolnenie.md) |
-| 08.12.2026 | MAX | [Забавное] Убежала | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Забавное» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/zabava/posts/2026-12-08-random-AaEgbxyQfzQ.md) |
 
 ## Сегодня
 
