@@ -38,14 +38,16 @@
 | [videosite](https://github.com/DimaNikolaevi4/videosite) | Концепция иммерсивного сайта-путеводителя (пока только замысел, кода нет) | участник | есть |
 | [Veronika](https://github.com/DimaNikolaevi4/Veronika) | Личные учебные материалы по геологическим дисциплинам | вне календаря | нет |
 | [cross-autoposting](https://github.com/DimaNikolaevi4/cross-autoposting) | Приватный бот MAX «Кросс Автопостинг» для пользовательских каналов (кросспостинг TG ↔ MAX) | вне календаря | нет |
-| [gemini-proxy](https://github.com/DimaNikolaevi4/gemini-proxy) | Инфраструктура: доступ к Gemini API из РФ через Cloudflare AI Gateway | вне календаря | нет |
+| [opencode-setup](https://github.com/DimaNikolaevi4/opencode-setup) | Инфраструктура OpenCode: каналы к моделям (Gemini через Cloudflare AI Gateway, Workers AI, GigaChat, OpenCode Go), установка и проверка | вне календаря | нет |
 
 ### Вне календаря — почему
 
 - **`Veronika`** — исключена владельцем 13.11.2026: личный проект, к методической
   базе техникума не относится.
 - **`cross-autoposting`** — отдельный сервисный бот, приватный, задач в общем плане нет.
-- **`gemini-proxy`** — техническая обвязка (доступ к API), плановых задач не имеет.
+- **`opencode-setup`** — техническая обвязка (доступ к моделям), плановых задач
+  не имеет. До 09.12.2026 назывался `gemini-proxy`: репозиторий переименован,
+  старые ссылки GitHub перенаправляет.
 - **`kalendar`** — сам хаб, план собирается из остальных репозиториев.
 
 Репозитории, удалённые ранее и не восстанавливаемые: `site` (17.11.2026, дубль
