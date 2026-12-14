@@ -1,6 +1,6 @@
 # Cloudflare Workers AI — лимиты и доступные модели
 
-Срез на **2026-12-07** (UTC 2026-12-07T14:08:19+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
+Срез на **2026-12-14** (UTC 2026-12-14T12:16:29+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
 
 ## 1. Что даёт бесплатный план
 
@@ -9,7 +9,7 @@
 | Дневная квота нейронов | 10000 |
 | Сброс квоты | 00:00 UTC |
 | Цена сверх квоты | $0.011 за 1 000 нейронов |
-| Всего моделей в прайсе | 74 |
+| Всего моделей в прайсе | 75 |
 | Из них требуют Paid | 9 |
 
 Практическое правило: **все модели, кроме перечисленных в разделе 3, доступны на бесплатном плане** в пределах дневной квоты нейронов. Отдельного списка «бесплатных моделей» у Cloudflare нет — бесплатен дневной бюджет нейронов.
@@ -56,6 +56,7 @@
 | Image-to-Text | 720 | — |
 | Object Detection | 3000 | — |
 | Summarization | 1500 | — |
+| System One | 500 (for the System One models: [@cf/cloudflare/clef](/workers-ai/models/clef/), [@cf/cloudflare/clef-2](/workers-ai/models/clef-2/), [@cf/cloudflare/clef-flash](/workers-ai/models/clef-flash/), [@cf/cloudflare/clef-omni](/workers-ai/models/clef-omni/), [@cf/cloudflare/clairic](/workers-ai/models/clairic/), and [@cf/cloudflare/clairic-flash](/workers-ai/models/clairic-flash/)) | — |
 | Text Classification | 2000 | — |
 | Text Embeddings | 3000 | `@cf/baai/bge-large-en-v1.5` — 1500 |
 | Text Generation | 300 (unless the model requires the Workers Paid plan) | — |
@@ -135,9 +136,10 @@
 | `@cf/leonardo/phoenix-1.0` | Изображения | — | — | — | да |
 | `@cf/ai4bharat/indictrans2-en-indic-1B` | Прочее | 31050 | 31050 | 460 | да |
 | `@cf/baai/bge-reranker-base` | Прочее | 283 | — | — | да |
-| `@cf/cloudflare/clairic` | Прочее | — | — | — | да |
+| `@cf/cloudflare/clairic` | Прочее | 21818 | — | — | да |
 | `@cf/cloudflare/clairic-flash` | Прочее | 9091 | — | — | да |
 | `@cf/cloudflare/clef` | Прочее | 21818 | — | — | да |
+| `@cf/cloudflare/clef-2` | Прочее | 21818 | — | — | да |
 | `@cf/cloudflare/clef-flash` | Прочее | 3455 | — | — | да |
 | `@cf/cloudflare/clef-omni` | Прочее | 13636 | — | — | да |
 | `@cf/huggingface/distilbert-sst-2-int8` | Прочее | 2394 | — | — | да |
@@ -158,10 +160,9 @@
 
 ## 7. Акции и источники
 
-- `@cf/cloudflare/clairic` costs $0.100 per M input tokens (9091 neurons) until December 1, 2026. From December 1, 2026, it costs $0.240 per M input tokens (21818 neurons). `@cf/cloudflare/clairic-flash` stays at $0.100 per M input tokens.
 
-- `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `79d82e323787…`
-- `limits`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/limits.mdx — sha256 `5e549327a4b7…`
-- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `163818059d30…`
+- `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `e9d34f8b2ef0…`
+- `limits`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/limits.mdx — sha256 `8f450f581627…`
+- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `114bc51c5427…`
 - `m2m100`: https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md — sha256 `6ab4343aef3b…`
-- Индекс страниц Workers AI в docs: 134
+- Индекс страниц Workers AI в docs: 135
