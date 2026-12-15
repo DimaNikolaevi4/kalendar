@@ -61,7 +61,7 @@ def main() -> None:
         die(f"нет файла источника: {src}")
 
     try:
-        data = json.loads(src.read_text(encoding="utf-8"))
+        data = json.loads(src.read_text(encoding="utf-8-sig"))
     except json.JSONDecodeError as e:
         die(f"JSON невалиден: {e}")
 
