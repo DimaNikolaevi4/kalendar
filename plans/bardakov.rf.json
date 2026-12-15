@@ -1,8 +1,28 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-14T13:43:44+03:00",
+  "updated_at": "2026-12-15T08:36:51+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
+    {
+      "id": "home-page",
+      "title": "Наполнить главную страницу (шапку и подвал не трогать)",
+      "when": null,
+      "time": null,
+      "status": "todo",
+      "why": "Оценка владельца 14.12.2026: качество плохое («ерунда, школьного уровня»). Пока оставлена как есть. Далее — наполнять ПО БЛОКАМ (секция за секцией), автоматически через агентов, с обязательной проверкой качества оркестратором (правило 3 в AGENTS.md). Шапка/подвал/ротор не трогать.",
+      "link": "src/content/index.njk",
+      "source": "owner"
+    },
+    {
+      "id": "infra-deploy",
+      "title": "Инфраструктура: выяснить и починить деплой на GitHub Pages, настроить сборку",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 14.12.2026: SSH настроен (ключ), symlink assets/images -> img-large переименован, deploy.sh + docs/DEPLOY.md созданы, первый деплой успешен, https://сит.бардаков.рф/ работает (200). Сборка на сервере Beget по образцу cit-calck.",
+      "link": "",
+      "source": "owner"
+    },
     {
       "id": "rotator-review",
       "title": "Ревью секции rotator: довести до финального вида",
