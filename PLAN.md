@@ -1,27 +1,27 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **15.12.2026 08:27 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **15.12.2026 08:36 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
-Обновлено планов в хабе: **13** · задач всего: **336**
+Обновлено планов в хабе: **13** · задач всего: **338**
 
-Открытых задач: 174 · просрочено: **15** · сделано: 162
+Открытых задач: 175 · просрочено: **15** · сделано: 163
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 15.12 08:27 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 15.12 08:27 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 15.12 08:27 | 49 | 4 | 26 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 15.12 08:27 | 260 | 10 | 129 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 15.12 08:27 | 3 | 0 | 1 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 15.12 08:27 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 14.12 13:43 | 4 | 0 | 0 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 15.12 08:27 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 15.12 08:27 | 8 | 1 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 15.12 08:27 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 15.12 08:27 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 15.12 08:27 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 15.12 08:27 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 15.12 08:36 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 15.12 08:36 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 15.12 08:36 | 49 | 4 | 26 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 15.12 08:36 | 260 | 10 | 129 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 15.12 08:36 | 3 | 0 | 1 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 15.12 08:36 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 15.12 08:36 | 6 | 0 | 1 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 15.12 08:36 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 15.12 08:36 | 8 | 1 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 15.12 08:36 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 15.12 08:36 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 15.12 08:36 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 15.12 08:36 | 3 | 0 | 2 |
 
 ## Просрочено
 
@@ -209,6 +209,7 @@
 |---|---|---|---|
 | AvtoOtvety-Seller | Срочных дел нет: определить актуальные задачи репозитория в свободное время | владелец: остальные репозитории не требуют срочных дел | — |
 | avtosite | Срочных дел нет: определить актуальные задачи репозитория в свободное время | владелец: остальные репозитории не требуют срочных дел | — |
+| bardakov.rf | Наполнить главную страницу (шапку и подвал не трогать) | Оценка владельца 14.12.2026: качество плохое («ерунда, школьного уровня»). Пока оставлена как есть. Далее — наполнять ПО БЛОКАМ (секция за секцией), автоматически через агентов, с обязательной проверкой качества оркестратором (правило 3 в AGENTS.md). Шапка/подвал/ротор не трогать. | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/src/content/index.njk) |
 | bardakov.rf | Ревью секции rotator: довести до финального вида | последняя активность репо - секция rotator, её надо закрыть | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/DESIGN.md) |
 | bardakov.rf | Пройтись по docs/old-inventory.md: что из старого контента переносим в статику | без отбора контента не спланировать этап миграции | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/old-inventory.md) |
 | bardakov.rf | Определить следующий этап переноса: выборка страниц под миграцию | начинать после ревью rotator и отбора контента | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/DESIGN.md) |
