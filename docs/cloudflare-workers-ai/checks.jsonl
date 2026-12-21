@@ -2,3 +2,4 @@
 {"date": "2026-11-30", "checked_at": "2026-11-30T14:02:52+00:00", "sources": {"pricing": "79d82e323787", "limits": "5e549327a4b7", "docs_index": "169c2de531a7", "m2m100": "e04045e21756"}, "changes": 1, "result": "changes"}
 {"date": "2026-12-07", "checked_at": "2026-12-07T14:08:19+00:00", "sources": {"pricing": "79d82e323787", "limits": "5e549327a4b7", "docs_index": "163818059d30", "m2m100": "6ab4343aef3b"}, "changes": 3, "result": "changes"}
 {"date": "2026-12-14", "checked_at": "2026-12-14T12:16:29+00:00", "sources": {"pricing": "e9d34f8b2ef0", "limits": "8f450f581627", "docs_index": "114bc51c5427", "m2m100": "6ab4343aef3b"}, "changes": 8, "result": "changes"}
+{"date": "2026-12-21", "checked_at": "2026-12-21T07:22:16+00:00", "sources": {"pricing": "34b09faec427", "limits": "8f450f581627", "docs_index": "257a264838b9", "m2m100": "6ab4343aef3b"}, "changes": 5, "result": "changes"}

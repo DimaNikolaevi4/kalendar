@@ -1,6 +1,6 @@
 # Cloudflare Workers AI — лимиты и доступные модели
 
-Срез на **2026-12-14** (UTC 2026-12-14T12:16:29+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
+Срез на **2026-12-21** (UTC 2026-12-21T07:22:16+00:00). Генерируется скриптом `bin/cloudflare_limits.py`; руками этот файл править не нужно.
 
 ## 1. Что даёт бесплатный план
 
@@ -9,8 +9,8 @@
 | Дневная квота нейронов | 10000 |
 | Сброс квоты | 00:00 UTC |
 | Цена сверх квоты | $0.011 за 1 000 нейронов |
-| Всего моделей в прайсе | 75 |
-| Из них требуют Paid | 9 |
+| Всего моделей в прайсе | 76 |
+| Из них требуют Paid | 10 |
 
 Практическое правило: **все модели, кроме перечисленных в разделе 3, доступны на бесплатном плане** в пределах дневной квоты нейронов. Отдельного списка «бесплатных моделей» у Cloudflare нет — бесплатен дневной бюджет нейронов.
 
@@ -40,6 +40,7 @@
 | `@cf/deepseek-ai/deepseek-v4-flash-0731` | LLM |
 | `@cf/deepseek-ai/deepseek-v4-pro-0813` | LLM |
 | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | LLM |
+| `@cf/deepseek-ai/deepseek-v4.1-flash-1214` | LLM |
 | `@cf/moonshotai/kimi-k2.6` | LLM |
 | `@cf/moonshotai/kimi-k2.7-code` | LLM |
 | `@cf/thinkingmachines/inkling-2-small` | LLM |
@@ -84,6 +85,7 @@
 | `@cf/deepseek-ai/deepseek-v4-flash-0731` | LLM | 40000 | 120000 | 227 | нет (Paid) |
 | `@cf/deepseek-ai/deepseek-v4-pro-0813` | LLM | 120000 | 360000 | 75 | нет (Paid) |
 | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | LLM | 27273 | 109091 | 282 | нет (Paid) |
+| `@cf/deepseek-ai/deepseek-v4.1-flash-1214` | LLM | 27273 | 109091 | 282 | нет (Paid) |
 | `@cf/google/gemma-3-12b-it` | LLM | 31371 | 50560 | 387 | да |
 | `@cf/google/gemma-4-26b-a4b-it` | LLM | 9091 | 27273 | 999 | да |
 | `@cf/ibm-granite/granite-4.0-h-micro` | LLM | 1542 | 10158 | 3,568 | да |
@@ -161,8 +163,8 @@
 ## 7. Акции и источники
 
 
-- `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `e9d34f8b2ef0…`
+- `pricing`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/pricing.mdx — sha256 `34b09faec427…`
 - `limits`: https://raw.githubusercontent.com/cloudflare/cloudflare-docs/production/src/content/docs/workers-ai/platform/limits.mdx — sha256 `8f450f581627…`
-- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `114bc51c5427…`
+- `docs_index`: https://developers.cloudflare.com/workers-ai/llms.txt — sha256 `257a264838b9…`
 - `m2m100`: https://developers.cloudflare.com/workers-ai/models/m2m100-1.2b/index.md — sha256 `6ab4343aef3b…`
-- Индекс страниц Workers AI в docs: 135
+- Индекс страниц Workers AI в docs: 112
