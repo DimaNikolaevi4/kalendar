@@ -1,18 +1,18 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **24.12.2026 08:20 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **24.12.2026 11:21 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
-Обновлено планов в хабе: **13** · задач всего: **333**
+Обновлено планов в хабе: **13** · задач всего: **334**
 
-Открытых задач: 199 · просрочено: **25** · сделано: 134
+Открытых задач: 200 · просрочено: **25** · сделано: 134
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
 | [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 24.12 08:20 | 1 | 0 | 0 |
 | [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 24.12 08:20 | 1 | 0 | 1 |
 | [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 24.12 08:20 | 58 | 2 | 32 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 24.12 08:20 | 246 | 21 | 94 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 24.12 11:21 | 247 | 21 | 94 |
 | [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 24.12 08:20 | 3 | 0 | 1 |
 | [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 24.12 08:20 | 1 | 0 | 0 |
 | [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 24.12 08:20 | 6 | 1 | 1 |
@@ -63,6 +63,7 @@
 | 24.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Причину инвалидности МСЭ будет запрашивать сама | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-24-mse-vvk.md) |
 | 24.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Единое пособие: с 1 апреля проверят счета | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-24-oboroty-schetov.md) |
 | 24.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Субсидия на ЖКУ: начнут учитывать имущество | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-24-subsidiya-zhku.md) |
+| 24.12.2026 | MAX | Перенести VK-зеркало ainow на хостинг (текст: свежие + старые 1/день, существующие окна крона) | сделать | Полный протокол: E:\github\kalendar\docs\ai-orchestration\prompts\06-vk-mirror-hosting.md. Цель: текстовое зеркало ainow -> VK (group_id 244506301) на хостинге Beget по образцу tg_mirror; свежие — через существующие хуки post_cron.php/morning_publish.php, старые 1/день — через существующее окно 16:00 (tg_mirror_backfill.php), новых cron не добавлять. Токен VK — /0s3/blogger-data/vk_ainow_token.txt; состояние — /0s3/blogger-data/vk-mirror-state.json с засиженными mid постов /wall-244506301_2 и /wall-244506301_3. Референс: roles/blogger/tools/vk_mirror_sync.py, docs/methodology/vk-mirror.md. Локальные автоматизации OpenCode удалены. | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/docs/methodology/vk-mirror.md) |
 
 ## На неделю (до 31.12.2026)
 
