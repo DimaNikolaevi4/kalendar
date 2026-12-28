@@ -1,6 +1,6 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-28T08:28:59+03:00",
+  "updated_at": "2026-12-28T11:20:42+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
     {
@@ -149,7 +149,7 @@
       "when": null,
       "time": null,
       "status": "backlog",
-      "why": "Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices).",
+      "why": "Lighthouse 28.12.2026 (после AVIF/width-height/кэша AVIF): осталось — students-competitions.mp4 4,75 МБ грузится целиком (автозапуск карточки), media 5,2–5,6 МБ из 6,3–6,8 МБ; sizes=\"100vw\" у слайдов главной (112 КБ AVIF на 367 px, ≈196 КБ лишних картинок); постеры 65–88 КБ и фото ротора 69–132 КБ (показ ~275×207) без AVIF/WebP; bootstrap-icons.woff2 134 КБ + font-display +140–460 мс, bootstrap-icons.css 14 КБ (98,7% правил не используется); CSS не минифицирован (≈10 КБ), 9 render-blocking CSS; TBT сильно шумит из-за Метрики (tag.js 2,3–4,1 с bootup). Отчёт: audit/current-site/lighthouse-2026-12-28.md. Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices).",
       "link": "docs/large-files-strategy.md",
       "source": "audit"
     },
@@ -158,9 +158,9 @@
       "title": "P2: прогон Lighthouse (a11y/SEO/best-practices) и разбор замечаний",
       "when": null,
       "time": null,
-      "status": "backlog",
-      "why": "Аудит 26.12.2026: количественных метрик a11y/SEO нет; прогнать после P0-фиксов, чтобы не мерить известные баги дважды. Отчёт п.8. Лицензии: запуск через npx/DevTools без установки; если всё же в devDependencies — обязательно добавить в src/_data/thirdPartyNotices.js (Lighthouse — Apache-2.0, свободная).",
-      "link": "audit/current-site/ui-ux-audit-2026-12-26.md",
+      "status": "done",
+      "why": "Выполнено 28.12.2026 (коммит b239f8e, Lighthouse 13.9.1 через npx без установки в проект): до правок a11y 95, bp 73/77, seo 100; после — a11y 100 и seo 100 на desktop и mobile. Исправлено: h4→h3 в подвале (heading-order), точки карусели 24×24 (target-size), aria-label ротора и логотипа с видимым текстом (label-content-name-mismatch), width/height у картинок (CLS mobile 0,093→0,002), .htaccess для AVIF (Content-Type image/avif + кэш 30 дней, раньше без заголовков). Best Practices 73 — все штрафы от Яндекс.Метрики (сторонние cookie, inspector-issues, ERR_CERT_AUTHORITY_INVALID mdd.yandex.net). По решению владельца 28.12.2026 (коммиты 408bdd0, 9de6304) сделан cookie-баннер как на старом сайте и страница политики /privacy/; Метрика грузится только после «Принять»: Best Practices 100, a11y 100, SEO 100, desktop Performance 89; остальное performance — в perf-media. Отчёт: audit/current-site/lighthouse-2026-12-28.md. Исходно: Аудит 26.12.2026: количественных метрик a11y/SEO нет; прогнать после P0-фиксов, чтобы не мерить известные баги дважды. Отчёт п.8. Лицензии: запуск через npx/DevTools без установки; если всё же в devDependencies — обязательно добавить в src/_data/thirdPartyNotices.js (Lighthouse — Apache-2.0, свободная).",
+      "link": "audit/current-site/lighthouse-2026-12-28.md",
       "source": "audit"
     },
     {
