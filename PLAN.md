@@ -1,27 +1,27 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **28.12.2026 08:28 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **28.12.2026 11:20 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
 Обновлено планов в хабе: **13** · задач всего: **348**
 
-Открытых задач: 208 · просрочено: **42** · сделано: 140
+Открытых задач: 207 · просрочено: **42** · сделано: 141
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 28.12 08:29 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 28.12 08:29 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 28.12 08:28 | 67 | 4 | 33 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 28.12 08:28 | 240 | 37 | 86 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 28.12 08:28 | 3 | 0 | 2 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 28.12 08:29 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 28.12 08:28 | 18 | 0 | 13 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 28.12 08:28 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 28.12 08:28 | 8 | 1 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 28.12 08:29 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 28.12 08:29 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 28.12 08:29 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 28.12 08:29 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 28.12 11:20 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 28.12 11:20 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 28.12 11:20 | 67 | 4 | 33 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 28.12 11:20 | 240 | 37 | 86 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 28.12 11:20 | 3 | 0 | 2 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 28.12 11:20 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 28.12 11:20 | 18 | 0 | 14 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 28.12 11:20 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 28.12 11:20 | 8 | 1 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 28.12 11:20 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 28.12 11:20 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 28.12 11:20 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 28.12 11:20 | 3 | 0 | 2 |
 
 ## Просрочено
 
@@ -242,8 +242,7 @@
 | bardakov.rf | Пройтись по docs/old-inventory.md: что из старого контента переносим в статику | без отбора контента не спланировать этап миграции | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/old-inventory.md) |
 | bardakov.rf | Определить следующий этап переноса: выборка страниц под миграцию | начинать после ревью rotator и отбора контента | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/DESIGN.md) |
 | bardakov.rf | Электронный вариант портфолио (главный результат) + грамоты по папкам: личные отдельно, студентов отдельно - красная зона | главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually. \| 26.12.2026: снята с активного плана, не актуальна. | — |
-| bardakov.rf | P2: ускорить главную — preload=none/lazy для карточных видео, poster вместо первого кадра, AVIF/WebP, ревизия mp4 и кэша Beget | Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices). | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/large-files-strategy.md) |
-| bardakov.rf | P2: прогон Lighthouse (a11y/SEO/best-practices) и разбор замечаний | Аудит 26.12.2026: количественных метрик a11y/SEO нет; прогнать после P0-фиксов, чтобы не мерить известные баги дважды. Отчёт п.8. Лицензии: запуск через npx/DevTools без установки; если всё же в devDependencies — обязательно добавить в src/_data/thirdPartyNotices.js (Lighthouse — Apache-2.0, свободная). | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/audit/current-site/ui-ux-audit-2026-12-26.md) |
+| bardakov.rf | P2: ускорить главную — preload=none/lazy для карточных видео, poster вместо первого кадра, AVIF/WebP, ревизия mp4 и кэша Beget | Lighthouse 28.12.2026 (после AVIF/width-height/кэша AVIF): осталось — students-competitions.mp4 4,75 МБ грузится целиком (автозапуск карточки), media 5,2–5,6 МБ из 6,3–6,8 МБ; sizes="100vw" у слайдов главной (112 КБ AVIF на 367 px, ≈196 КБ лишних картинок); постеры 65–88 КБ и фото ротора 69–132 КБ (показ ~275×207) без AVIF/WebP; bootstrap-icons.woff2 134 КБ + font-display +140–460 мс, bootstrap-icons.css 14 КБ (98,7% правил не используется); CSS не минифицирован (≈10 КБ), 9 render-blocking CSS; TBT сильно шумит из-за Метрики (tag.js 2,3–4,1 с bootup). Отчёт: audit/current-site/lighthouse-2026-12-28.md. Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices). | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/large-files-strategy.md) |
 | cit-calck.rf | Определить регулярные дела репозитория (что вообще планировать в календаре) | ритм работ пока не ясен — нужен разговор с владельцем | — |
 | ii-monolit | Срочных дел нет: определить актуальные задачи репозитория в свободное время | владелец: остальные репозитории не требуют срочных дел | — |
 | Konkurs | Резервные темы будущих конференций: расчёт ЗИП, LMS Moodle | по необходимости; Пельтье и ИИ-тьютор «Гравитация» переведены в активные треки (Энерго и Минск соответственно, решение 22.11) | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/plan-raboty.md) |
