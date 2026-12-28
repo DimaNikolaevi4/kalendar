@@ -1,6 +1,6 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-25T19:11:25+03:00",
+  "updated_at": "2026-12-28T08:28:59+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
     {
@@ -8,8 +8,8 @@
       "title": "Наполнить главную страницу (шапку и подвал не трогать)",
       "when": null,
       "time": null,
-      "status": "todo",
-      "why": "Оценка владельца 14.12.2026: качество плохое («ерунда, школьного уровня»). Пока оставлена как есть. Далее — наполнять ПО БЛОКАМ (секция за секцией), автоматически через агентов, с обязательной проверкой качества оркестратором (правило 3 в AGENTS.md). Шапка/подвал/ротор не трогать.",
+      "status": "done",
+      "why": "Оценка владельца 14.12.2026: качество плохое («ерунда, школьного уровня»). Пока оставлена как есть. Далее — наполнять ПО БЛОКАМ (секция за секцией), автоматически через агентов, с обязательной проверкой качества оркестратором (правило 3 в AGENTS.md). Шапка/подвал/ротор не трогать. | 26.12.2026: закрыта по решению владельца — выполнена.",
       "link": "src/content/index.njk",
       "source": "owner"
     },
@@ -28,8 +28,8 @@
       "title": "Ревью секции rotator: довести до финального вида",
       "when": null,
       "time": null,
-      "status": "backlog",
-      "why": "последняя активность репо - секция rotator, её надо закрыть",
+      "status": "done",
+      "why": "последняя активность репо - секция rotator, её надо закрыть | 26.12.2026: закрыта по решению владельца — выполнена.",
       "link": "docs/DESIGN.md",
       "source": "agent"
     },
@@ -56,12 +56,132 @@
     {
       "id": "portfolio-certificates",
       "title": "Электронный вариант портфолио (главный результат) + грамоты по папкам: личные отдельно, студентов отдельно - красная зона",
-      "when": "2026-12-15",
+      "when": null,
       "time": null,
-      "status": "todo",
-      "why": "главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually.",
+      "status": "backlog",
+      "why": "главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually. | 26.12.2026: снята с активного плана, не актуальна.",
       "link": "",
       "source": "owner"
+    },
+    {
+      "id": "ui-eyebrow-fit",
+      "title": "P0: пилюля .eyebrow по ширине содержимого (сейчас растянута на контейнер)",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: width:fit-content в .eyebrow + align-self:center в центрированной витрине (media <840px). Замер на живом: 585px -> 337px (по содержимому), 360px — по центру. UI/UX-аудит 26.12.2026: .eyebrow (inline-flex) в flex-column-родителе растягивается stretch до ~592px при тексте ~300px; видно на hero и всех showcase-секциях в light/dark на 360-1280px. Fix: width:fit-content / align-self:center. Отчёт: audit/current-site/ui-ux-audit-2026-12-26.md п.2",
+      "link": "src/styles/components.css",
+      "source": "audit"
+    },
+    {
+      "id": "ui-video-poster",
+      "title": "P0: poster-кадры для всех видео главной, уход от чёрных областей, оформление большого ролика",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: 4 постера (students-competitions, hobby-multfilm, prepodavatel, prepodavatel-goda-2025) извлечены кадром из видео (захват кадра через браузер, без npm/ffmpeg-static), подключены в index.njk/idea-iceman.njk/section-rotator.njk; preload=none у карточных видео; фон видео — токен --media-plate (был сырой #000). Итого 4/4 видео с poster, чёрных областей нет. Аудит 26.12.2026: 4 mp4 без poster; карточные ролики до загрузки кадра — чёрные кляксы в овалах (light), большой prepodavatel-goda-2025.mp4 — чёрный прямоугольник с нативными controls вне дизайн-системы. Отчёт п.5. Лицензии: новых зависимостей нет; poster — собственные ассеты, извлечение кадра — системный ffmpeg (НЕ npm-пакет), кастомный плеер (если будет) — только vanilla JS, без Plyr/Video.js.",
+      "link": "src/_includes/sections/idea-iceman.njk",
+      "source": "audit"
+    },
+    {
+      "id": "ui-watermark",
+      "title": "P0: декоративные формулы-водяные знаки не поверх текста",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: на <768px body::after display:none (формулы шли прямо через строки), на десктопе opacity 0.7. Проверено на живом: 360px — display:none, 1280px — opacity 0.7. Аудит 26.12.2026: P=U·I, F=B·I·L, U=I·R пересекают абзацы и заголовки, на 360px идут через текст. Увести за контент / снизить плотность / отключать <768px. Отчёт п.3",
+      "link": "src/styles/layout.css",
+      "source": "audit"
+    },
+    {
+      "id": "ui-muted-contrast",
+      "title": "P0: контраст приглушённого текста на серых поверхностях светлой темы до ≥4.5:1",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: --text-muted light #78716C -> #66605A; замер на живом: 4.77:1 на --bg-secondary, 5.88 на bg-subtle, 6.17 на bg-primary — все пары AA. Аудит 26.12.2026: --text-muted #78716C на --bg-secondary #E5E1DC ≈3.7:1 при 12-13px (подписи «Раздел», cite, статистика) — провал WCAG AA. Ввести усиленный muted для цветных поверхностей. Отчёт п.4",
+      "link": "src/styles/tokens.css",
+      "source": "audit"
+    },
+    {
+      "id": "a11y-sections-h2",
+      "title": "P1: скрытый h2 «Разделы сайта» перед карточками (устранить скачок h1→h3)",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: в quick-links.njk добавлен скрытый h2 «Разделы сайта» (sr-only), region переведён на aria-labelledby; проверено на живом (region + h2 + 3 карточки). Аудит 26.12.2026 (подтверждён и сторонним аудитом): в region «Разделы сайта» карточки с h3 без предшествующего h2. Отчёт п.1",
+      "link": "src/content/index.njk",
+      "source": "audit"
+    },
+    {
+      "id": "ui-footer-targets",
+      "title": "P1: цели клика нижней строки подвала ≥24px, навигации подвала — к 44px",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: .footer-links a 32 → 44px, ссылки нижней строки («библиотеки», «Карта сайта») 18 → 24px; замер на живом: 44/24/24. Аудит 26.12.2026: «библиотеки», «Карта сайта», © высотой ~18-22px — ниже WCAG 2.5.8 (24px); nav-ссылки подвала 32px. Отчёт п.7",
+      "link": "src/styles/components.css",
+      "source": "audit"
+    },
+    {
+      "id": "ui-focus-ring",
+      "title": "P1: фокус-кольцо ≥2px, единообразно в трёх темах",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: замер на кнопке карусели в трёх темах — light 3px #CA8A04, dark 3px #818CF8, HC 3px #00FFFF; глобальный :focus-visible в a11y.css — 3px. Требование ≥2px выполняется, правок не потребовалось (замер 1.6px из аудита не воспроизводится — вероятно, при CSS-zoom эмуляции). Аудит 26.12.2026: замер focus-visible на кнопке карусели — outline 1.6px; рекомендация ≥2px. Отчёт п.5",
+      "link": "src/styles/a11y.css",
+      "source": "audit"
+    },
+    {
+      "id": "ui-disabled-states",
+      "title": "P1: стили :disabled/[aria-disabled] для кнопок карусели",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: добавлены стили :disabled для .home-carousel__arrow/__toggle/__dot (opacity 0.4 !important — перебивает showcase-правило, cursor not-allowed, pointer-events none); aria-disabled у карточек ротора уже был оформлен в section-rotator.css. Замер на живом: opacity 0.4. Аудит 26.12.2026: disabled в разметке карусели есть, стили :disabled в components.css не обнаружены. Отчёт п.5",
+      "link": "src/styles/components.css",
+      "source": "audit"
+    },
+    {
+      "id": "perf-media",
+      "title": "P2: ускорить главную — preload=none/lazy для карточных видео, poster вместо первого кадра, AVIF/WebP, ревизия mp4 и кэша Beget",
+      "when": null,
+      "time": null,
+      "status": "backlog",
+      "why": "Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices).",
+      "link": "docs/large-files-strategy.md",
+      "source": "audit"
+    },
+    {
+      "id": "perf-lighthouse",
+      "title": "P2: прогон Lighthouse (a11y/SEO/best-practices) и разбор замечаний",
+      "when": null,
+      "time": null,
+      "status": "backlog",
+      "why": "Аудит 26.12.2026: количественных метрик a11y/SEO нет; прогнать после P0-фиксов, чтобы не мерить известные баги дважды. Отчёт п.8. Лицензии: запуск через npx/DevTools без установки; если всё же в devDependencies — обязательно добавить в src/_data/thirdPartyNotices.js (Lighthouse — Apache-2.0, свободная).",
+      "link": "audit/current-site/ui-ux-audit-2026-12-26.md",
+      "source": "audit"
+    },
+    {
+      "id": "ux-search-hotkey",
+      "title": "P3: клавиша «/» открывает поиск",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: в main.js (initSearchModal) добавлен обработчик «/» — открывает модалку поиска, игнорируется в полях ввода (INPUT/TEXTAREA/SELECT/contentEditable) и при модификаторах; Escape закрывает. Проверено на живом: открытие, фокус в поле, игнорирование в поле /search/. Из стороннего аудита 26.12.2026 (разумное). Отчёт п.9",
+      "link": "src/content/search.njk",
+      "source": "audit"
+    },
+    {
+      "id": "ux-breadcrumbs",
+      "title": "P3: хлебные крошки на внутренних страницах",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 26.12.2026: автокрошки в page.njk покрывали все страницы, но глубокие давали 2 уровня вместо цепочки — в front matter 8 страниц добавлены полные breadcrumbs (обучение ×4, абитуриент ×3, контакты). Замер на живом: /obuchenie/kip/ → Главная → Обучение → КИП. Из стороннего аудита 26.12.2026 (разумное); главную не трогает. Отчёт п.9",
+      "link": "src/_includes/layouts/page.njk",
+      "source": "audit"
     }
   ]
 }
