@@ -1,27 +1,27 @@
 # План по всем репозиториям `E:\github`
 
-> Собрано автоматически: **28.12.2026 11:20 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
+> Собрано автоматически: **29.12.2026 10:21 МСК**, задача «kalendar build plan» (07:25). Источники — `plans/*.json`,
 > их «скидывают» репозитории скриптом `drop.py`; источник истины — `plan.json` в корне каждого репо. Ручные правки PLAN.md бессмысленны.
 
-Обновлено планов в хабе: **13** · задач всего: **348**
+Обновлено планов в хабе: **13** · задач всего: **350**
 
-Открытых задач: 207 · просрочено: **42** · сделано: 141
+Открытых задач: 206 · просрочено: **47** · сделано: 144
 
 | репозиторий | план обновлён | всего | просрочено | сделано |
 |---|---|---|---|---|
-| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 28.12 11:20 | 1 | 0 | 0 |
-| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 28.12 11:20 | 1 | 0 | 1 |
-| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 28.12 11:20 | 67 | 4 | 33 |
-| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 28.12 11:20 | 240 | 37 | 86 |
-| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 28.12 11:20 | 3 | 0 | 2 |
-| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 28.12 11:20 | 1 | 0 | 0 |
-| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 28.12 11:20 | 18 | 0 | 14 |
-| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 28.12 11:20 | 3 | 0 | 2 |
-| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 28.12 11:20 | 8 | 1 | 1 |
-| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 28.12 11:20 | 1 | 0 | 0 |
-| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 28.12 11:20 | 1 | 0 | 0 |
-| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 28.12 11:20 | 1 | 0 | 0 |
-| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 28.12 11:20 | 3 | 0 | 2 |
+| [AvtoOtvety-Seller](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/AvtoOtvety-Seller.json) | 29.12 10:21 | 1 | 0 | 0 |
+| [BPLA](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/BPLA.json) | 29.12 10:21 | 1 | 0 | 1 |
+| [Konkurs](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/Konkurs.json) | 29.12 10:21 | 67 | 5 | 33 |
+| [MAX](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/MAX.json) | 29.12 10:21 | 240 | 41 | 86 |
+| [YMK](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/YMK.json) | 29.12 10:21 | 3 | 0 | 2 |
+| [avtosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/avtosite.json) | 29.12 10:21 | 1 | 0 | 0 |
+| [bardakov.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/bardakov.rf.json) | 29.12 10:21 | 20 | 0 | 17 |
+| [cit-calck.rf](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/cit-calck.rf.json) | 29.12 10:21 | 3 | 0 | 2 |
+| [demoexam-kip](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/demoexam-kip.json) | 29.12 10:21 | 8 | 1 | 1 |
+| [ii-monolit](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/ii-monolit.json) | 29.12 10:21 | 1 | 0 | 0 |
+| [moodle](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/moodle.json) | 29.12 10:21 | 1 | 0 | 0 |
+| [videosite](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/videosite.json) | 29.12 10:21 | 1 | 0 | 0 |
+| [vol](https://github.com/DimaNikolaevi4/kalendar/blob/main/plans/vol.json) | 29.12 10:21 | 3 | 0 | 2 |
 
 ## Просрочено
 
@@ -69,18 +69,13 @@
 | 27.12.2026 | MAX | [AI] Промпт: что это и шпаргалка из конвейера 📝 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-27-prompt-chto-eto-i-shpargalka-iz-konveyera.md) |
 | 27.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Семейная налоговая выплата: как вернуть НДФЛ | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-27-semejnaya-vyplata.md) |
 | 27.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Налоговый вычет на детей: сколько вернут | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-27-vychet-detey.md) |
-
-## Сегодня
-
-| когда | репо | задача | статус | зачем | ссылка |
-|---|---|---|---|---|---|
 | 28.12.2026 | Konkurs | «Инносоциум»: проверить результаты студентов (презентация и канал); если работ нет — сделать самим | сделать | Срок C4 — 28.12.2026 18:00; презентация P1–P4 должна быть сдана до 24.12.2026. Если работ студентов нет — собрать презентацию и запустить канал самим до 20.01.2027. | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/Innosocium-2027/%D0%BF%D0%B0%D0%BA%D0%B5%D1%82_%D0%B7%D0%B0%D0%B4%D0%B0%D1%87_%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B0%D0%BC/README.md) |
 | 28.12.2026 | MAX | [Коты, кошки и котята] Дружба собак и кошек. | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-28-023-druzhba-sobak-i-koshek-p1.md) |
 | 28.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Пенсия после 80 лет: выплата удвоится сама | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-28-pensia-80.md) |
 | 28.12.2026 | MAX | [AI] Презентации: Gamma, Сократик, Slidy 🎞️ | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-28-prezentacii-gamma-sokratik-slidy.md) |
 | 28.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Ветераны СВО будут лечиться до 42 дней | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-28-sankur-svo.md) |
 
-## На неделю (до 04.01.2027)
+## Сегодня
 
 | когда | репо | задача | статус | зачем | ссылка |
 |---|---|---|---|---|---|
@@ -88,6 +83,11 @@
 | 29.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Имущественный вычет: верните 260 тысяч за жильё | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-29-imuschestvennyy-vychet.md) |
 | 29.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Социальный вычет: 110 тысяч за обучение ребёнка | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-29-socvychet-uchenie.md) |
 | 29.12.2026 | MAX | [AI] Спеть свою песню: нейросети для музыки 🎤 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-29-spet-svoyu-pesnyu-neyroseti-dlya-muzyki.md) |
+
+## На неделю (до 05.01.2027)
+
+| когда | репо | задача | статус | зачем | ссылка |
+|---|---|---|---|---|---|
 | 30.12.2026 | MAX | [Коты, кошки и котята] Древние ритуалы с кошками | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2026-12-30-022-drevnie-ritualy-s-koshkami-p1.md) |
 | 30.12.2026 | MAX | [AI] Чат-боты в MAX: какие полезны и безопасны 🤖 | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/ainow/posts/2026-12-30-chat-boty-v-max-kakie-polezny-i-bezopasny.md) |
 | 30.12.2026 | MAX | [Своё положено: льготы, выплаты и пособия] Две индексации пенсий в 2027 году | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Своё положено: льготы, выплаты и пособия» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/na100/posts/2026-12-30-dve-indeksacii.md) |
@@ -95,15 +95,15 @@
 | 02.01.2027 | MAX | [Коты, кошки и котята] На фото — герои завтрашнего выпуска | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2027-01-02-026-21-noyabrya-img1.md) |
 | 03.01.2027 | MAX | [Коты, кошки и котята] Жуковский парк | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2027-01-03-026-21-noyabrya-p1.md) |
 | 04.01.2027 | MAX | [Коты, кошки и котята] Герои завтрашней статьи — на фото | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2027-01-04-028-istoriya-1-pobedy-knyazya-svyatoslava-glazami-ko-img1.md) |
+| 05.01.2027 | MAX | [Коты, кошки и котята] История 1 победы князя Святослава глазами кошки Муськи | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/catden/posts/2027-01-05-028-istoriya-1-pobedy-knyazya-svyatoslava-glazami-ko-p1.md) |
+| 05.01.2027 | MAX | [Дмитрий Бардаков \| Преподаватель и наставник] Разбор неисправности: алгоритм студента у стенда | запланировано | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Дмитрий Бардаков \| Преподаватель и наставник» | [открыть](https://github.com/DimaNikolaevi4/MAX/blob/main/roles/blogger/channels/administrator/posts/2027-01-05-razbor-neispravnosti-algoritm.md) |
 
-## Запланировано (позже 04.01.2027)
+## Запланировано (позже 05.01.2027)
 
-<details><summary>задач: 128 — развернуть</summary>
+<details><summary>задач: 126 — развернуть</summary>
 
 | когда | репо | задача | зачем |
 |---|---|---|---|
-| 05.01.2027 | MAX | [Коты, кошки и котята] История 1 победы князя Святослава глазами кошки Муськи | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
-| 05.01.2027 | MAX | [Дмитрий Бардаков \| Преподаватель и наставник] Разбор неисправности: алгоритм студента у стенда | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Дмитрий Бардаков \| Преподаватель и наставник» |
 | 06.01.2027 | MAX | [Коты, кошки и котята] Исследователи анализируют ДНК 209 древних кошек, живших до нашей эры | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 08.01.2027 | MAX | [Коты, кошки и котята] На фото — герои завтрашней статьи | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «Коты, кошки и котята» |
 | 09.01.2027 | MAX | [AI] Карта локальных инструментов: шесть блоков 🗺️ | публикация только через хостинг-крон; локальные задачи Windows не используются, канал «AI» |
@@ -242,7 +242,6 @@
 | bardakov.rf | Пройтись по docs/old-inventory.md: что из старого контента переносим в статику | без отбора контента не спланировать этап миграции | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/old-inventory.md) |
 | bardakov.rf | Определить следующий этап переноса: выборка страниц под миграцию | начинать после ревью rotator и отбора контента | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/DESIGN.md) |
 | bardakov.rf | Электронный вариант портфолио (главный результат) + грамоты по папкам: личные отдельно, студентов отдельно - красная зона | главное - получить портфолио к 15.12; разложение грамот - рабочая часть задачи. 05.12.2026: portfolio folder created in repo, task done manually. \| 26.12.2026: снята с активного плана, не актуальна. | — |
-| bardakov.rf | P2: ускорить главную — preload=none/lazy для карточных видео, poster вместо первого кадра, AVIF/WebP, ревизия mp4 и кэша Beget | Lighthouse 28.12.2026 (после AVIF/width-height/кэша AVIF): осталось — students-competitions.mp4 4,75 МБ грузится целиком (автозапуск карточки), media 5,2–5,6 МБ из 6,3–6,8 МБ; sizes="100vw" у слайдов главной (112 КБ AVIF на 367 px, ≈196 КБ лишних картинок); постеры 65–88 КБ и фото ротора 69–132 КБ (показ ~275×207) без AVIF/WebP; bootstrap-icons.woff2 134 КБ + font-display +140–460 мс, bootstrap-icons.css 14 КБ (98,7% правил не используется); CSS не минифицирован (≈10 КБ), 9 render-blocking CSS; TBT сильно шумит из-за Метрики (tag.js 2,3–4,1 с bootup). Отчёт: audit/current-site/lighthouse-2026-12-28.md. Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices). | [открыть](https://github.com/DimaNikolaevi4/bardakov.rf/blob/main/docs/large-files-strategy.md) |
 | cit-calck.rf | Определить регулярные дела репозитория (что вообще планировать в календаре) | ритм работ пока не ясен — нужен разговор с владельцем | — |
 | ii-monolit | Срочных дел нет: определить актуальные задачи репозитория в свободное время | владелец: остальные репозитории не требуют срочных дел | — |
 | Konkurs | Резервные темы будущих конференций: расчёт ЗИП, LMS Moodle | по необходимости; Пельтье и ИИ-тьютор «Гравитация» переведены в активные треки (Энерго и Минск соответственно, решение 22.11) | [открыть](https://github.com/DimaNikolaevi4/Konkurs/blob/main/plan-raboty.md) |
