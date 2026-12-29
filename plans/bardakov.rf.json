@@ -1,6 +1,6 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-28T11:20:42+03:00",
+  "updated_at": "2026-12-29T10:21:17+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
     {
@@ -148,9 +148,9 @@
       "title": "P2: ускорить главную — preload=none/lazy для карточных видео, poster вместо первого кадра, AVIF/WebP, ревизия mp4 и кэша Beget",
       "when": null,
       "time": null,
-      "status": "backlog",
-      "why": "Lighthouse 28.12.2026 (после AVIF/width-height/кэша AVIF): осталось — students-competitions.mp4 4,75 МБ грузится целиком (автозапуск карточки), media 5,2–5,6 МБ из 6,3–6,8 МБ; sizes=\"100vw\" у слайдов главной (112 КБ AVIF на 367 px, ≈196 КБ лишних картинок); постеры 65–88 КБ и фото ротора 69–132 КБ (показ ~275×207) без AVIF/WebP; bootstrap-icons.woff2 134 КБ + font-display +140–460 мс, bootstrap-icons.css 14 КБ (98,7% правил не используется); CSS не минифицирован (≈10 КБ), 9 render-blocking CSS; TBT сильно шумит из-за Метрики (tag.js 2,3–4,1 с bootup). Отчёт: audit/current-site/lighthouse-2026-12-28.md. Аудит 26.12.2026: первая загрузка >15с, 63 запроса, 4 mp4 на странице. Отчёт п.8. Лицензии: AVIF/WebP — уже объявленные sharp/@11ty/eleventy-img; перекодирование mp4 — только системный ffmpeg, ffmpeg-static через npm недопустим (GPL-3.0 + правка third-party-notices).",
-      "link": "docs/large-files-strategy.md",
+      "status": "done",
+      "why": "Выполнено 28.12.2026 (коммиты b059c0b, a4a571a): видео на хостинге перекодированы системным ffmpeg (H.264, faststart, без звука в карточках): students-competitions 4,74 МБ → 218 КБ, hobby-multfilm 1,23 МБ → 399 КБ, prepodavatel 19,3 МБ → 193 КБ (960×540, автоповорот rotation=-90), prepodavatel-goda-2025 85,5 МБ → 19,0 МБ; ссылки ?v=20261228, оригиналы в ~/bardakov.rf-v2/large-media/video-backup-2026-12-28/. Карточные видео и видео ротора грузятся лениво через data-src (main.js, section-rotator.js), большое видео preload=none; постеры переведены в WebP (280 → 99 КБ). bootstrap-icons — сабсет из 29 иконок: woff2 134 КБ → 3,2 КБ, CSS 101 КБ → 2,3 КБ, font-display: swap, абсолютный url. CSS: 9 render-blocking файлов собраны в один site.css (esbuild, 103 КБ raw / 18,7 КБ gzip, ?v= по хэшу), пользовательские JS минифицированы, esbuild добавлен в devDependencies и third-party notices. Кэш: assets/{css,js,vendor,fonts,images}/.htaccess (immutable 1 год); на Beget nginx применяет его только к AVIF (теперь public, max-age=31536000, immutable), css/js/woff2/webp отдаёт со своими 7/30 днями; шрифты inter/manrope версионируются ?v=. deploy.sh на сервере синхронизирован с репозиторием. Lighthouse 28.12 после правок: desktop Performance 94 / A11y 100 / BP 100 / SEO 100, 298 КиБ (было 8 023 КБ), LCP 0,6 с, TBT 70 мс, CLS 0,002; mobile 65 / 100 / 100 / 100, 382 КиБ (было 6 130 КБ), Media 0 КБ. Отчёт: audit/current-site/lighthouse-2026-12-28-perf-media.md.",
+      "link": "audit/current-site/lighthouse-2026-12-28-perf-media.md",
       "source": "audit"
     },
     {
@@ -182,6 +182,26 @@
       "why": "Выполнено 26.12.2026: автокрошки в page.njk покрывали все страницы, но глубокие давали 2 уровня вместо цепочки — в front matter 8 страниц добавлены полные breadcrumbs (обучение ×4, абитуриент ×3, контакты). Замер на живом: /obuchenie/kip/ → Главная → Обучение → КИП. Из стороннего аудита 26.12.2026 (разумное); главную не трогает. Отчёт п.9",
       "link": "src/_includes/layouts/page.njk",
       "source": "audit"
+    },
+    {
+      "id": "obo-mne-section",
+      "title": "Наполнить раздел «Обо мне» (хаб, биография, методическая работа, достижения, хобби, контакты)",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 28.12.2026: созданы страницы /obo-mne/ (хаб с портретом, фактами и 5 карточками), /obo-mne/biografiya/, /obo-mne/metodicheskaya-rabota/ (31 документ + папка 2024 г. по годам, 32 рабочие ссылки на Яндекс.Диск со старого живого сайта — в old/new-stack вместо них были «#»), /obo-mne/dostizheniya/ (галерея 35 изображений WebP ≤900 px, 3,1 МБ), /obo-mne/khobbi/ («Нейро Мульт Студия» + книга Roni Terram «Полудница»), главы книги 1 и 2 (полный текст со старого сайта), обновлены /obo-mne/kontakty/. Тексты переписаны на фактах без канцелярита. Изображения teacher-at-work/methodical/neuro-mult-studio добавлены в IMAGE_TARGETS; сабсет иконок расширен 29 → 38; в page.njk убраны пустые слоты-заглушки вокруг контента; sitemap дополнен. Проверено: html-validate 0 ошибок, headless Chrome desktop/mobile — 0 ошибок консоли, 0 битых ссылок/картинок, нет горизонтальной прокрутки. Отчёт: audit/current-site/obo-mne-2026-12-28.md.",
+      "link": "audit/current-site/obo-mne-2026-12-28.md",
+      "source": "owner"
+    },
+    {
+      "id": "vospitanie-section",
+      "title": "Наполнить раздел «Воспитание» (хаб, для родителей, разговоры о важном, советы студентам, нормативные документы)",
+      "when": null,
+      "time": null,
+      "status": "done",
+      "why": "Выполнено 28.12.2026 по сверке со старым сайтом бардаков.рф/vospitanie и архивом old/: создан хаб /vospitanie/ (вступление, цитата Макаренко, 4 карточки разделов, галерея «Общественная работа студентов» из 6 фото); /vospitanie/dlya-roditelej/ (вступление, 6 карточек статей) и 6 полных статей (16 правил, суицид, экзамены, алкоголь/наркотики, стресс, юридическая ответственность); /vospitanie/razgovory-o-vazhnom/ — 32 сценария по месяцам (сентябрь–май) со ссылками на PDF; /vospitanie/prakticheskie-sovety-studentam/ — статья о предэкзаменационном стрессе; /vospitanie/normativnye-dokumenty/ — 6 документов техникума и 7 памяток по безопасности (WebP-галерея). PDF (39 МБ «Разговоры о важном» + 5,8 МБ нормативные документы) загружены на хостинг в large-media/documents/{razgovor,vospitanie} с ASCII-именами и отдаются через /assets/documents/... (HTTP 200). Изображения class.jpg/parents.jpg добавлены в IMAGE_TARGETS, community-фото и памятки — WebP в src/assets/images/vospitanie/. Стили .info-cards/.article-text/.article-nav; sitemap дополнен 10 URL. Проверено: frontmatter 33/33, html-validate 0 ошибок, headless Chrome desktop/mobile — 0 ошибок консоли/битых ссылок/горизонтальной прокрутки. Отчёт: audit/current-site/vospitanie-2026-12-28.md.",
+      "link": "audit/current-site/vospitanie-2026-12-28.md",
+      "source": "owner"
     }
   ]
 }
