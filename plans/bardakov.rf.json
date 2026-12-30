@@ -1,6 +1,6 @@
 {
   "repo": "bardakov.rf",
-  "updated_at": "2026-12-29T10:21:17+03:00",
+  "updated_at": "2026-12-30T12:01:55+03:00",
   "source_file": "E:\\github\\bardakov.rf\\plan.json",
   "tasks": [
     {
@@ -38,8 +38,8 @@
       "title": "Пройтись по docs/old-inventory.md: что из старого контента переносим в статику",
       "when": null,
       "time": null,
-      "status": "backlog",
-      "why": "без отбора контента не спланировать этап миграции",
+      "status": "done",
+      "why": "Выполнено 29.12.2026 (коммит 4327e4d): docs/old-inventory.md актуализирован — исправлена таблица «Что брать для миграции» (хостинг документов в large-media/documents, menu.yaml, contacts.yaml, migration-source/redirects.csv, robots.txt), добавлен раздел «Отбор контента и статус миграции на 29.12.2026»: все содержательные разделы old/new-stack/site (obo-mne, vospitanie, obuchenie, abiturientu) перенесены, архив old/ остаётся источником; 5 документов «Обучение» загружены на хостинг (HTTP 200); что не переносится (Joomla-архив, homepage, большие mp4, отсутствующие файлы методичек электромонтёра) зафиксировано.",
       "link": "docs/old-inventory.md",
       "source": "agent"
     },
@@ -48,9 +48,9 @@
       "title": "Определить следующий этап переноса: выборка страниц под миграцию",
       "when": null,
       "time": null,
-      "status": "backlog",
-      "why": "начинать после ревью rotator и отбора контента",
-      "link": "docs/DESIGN.md",
+      "status": "done",
+      "why": "Выполнено 29.12.2026 (коммиты 4327e4d, 8bf1f64): заполнены все 9 заглушек и добавлены новые маршруты в «Обучение» (16 страниц: хаб, КИП, перечень и 9 практических работ МДК 01.05, электромонтёр, КСК, лекции ПМ.02 + раздел 1) и «Абитуриенту» (12 страниц: хаб, документация, 6 профессий, 2 специальности) — всего 28 страниц по migration-source/redirects.csv. Тексты на фактах старого сайта и new-stack, подписи к фото исправлены по реальным снимкам, 5 методических документов на хостинге (/assets/documents/obuchenie/..., HTTP 200), изображения WebP, sitemap 50 URL. Проверено: сборка, frontmatter 52/52, html-validate 28 страниц — 0 ошибок, headless Chrome desktop/mobile (56 загрузок) — 0 проблем, 62 внутренние ссылки — 0 битых; живые 28 страниц и 5 документов — HTTP 200, главная и /privacy/ не менялись. Отчёт: audit/current-site/obuchenie-abiturientu-2026-12-29.md.",
+      "link": "audit/current-site/obuchenie-abiturientu-2026-12-29.md",
       "source": "agent"
     },
     {
